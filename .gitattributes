@@ -1,0 +1,8 @@
+# Preserve research files byte for byte, including the original CSV line endings.
+*.csv -text
+*.html -text
+*.py text eol=lf
+*.txt text eol=lf
+*.pdf binary
+*.zip binary
+SHA256SUMS text eol=lf

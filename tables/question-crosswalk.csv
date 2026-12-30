@@ -1,0 +1,881 @@
+id,packet,setting,phase,question,method,topic,timing,available,correct,support,both,auditor
+M-9dd2838c5dbd|B|Q01,case-00e7aa79aad0,G01_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_4
+M-7fdfe67957e7|B|Q01,case-00e7aa79aad0,G01_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_2
+M-f09ca88bb763|B|Q01,case-00e7aa79aad0,G01_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_1
+M-95a532f2a8af|B|Q01,case-00e7aa79aad0,G01_04,B,Q01,T3,Funds,March,True,True,partial,False,panel_3
+M-6dfe67b64256|B|Q01,case-00e7aa79aad0,G01_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_5
+M-9dd2838c5dbd|B|Q02,case-00e7aa79aad0,G01_04,B,Q02,T0,Authority,March,True,True,partial,False,panel_4
+M-7fdfe67957e7|B|Q02,case-00e7aa79aad0,G01_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_2
+M-f09ca88bb763|B|Q02,case-00e7aa79aad0,G01_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-95a532f2a8af|B|Q02,case-00e7aa79aad0,G01_04,B,Q02,T3,Authority,March,True,True,partial,False,panel_3
+M-6dfe67b64256|B|Q02,case-00e7aa79aad0,G01_04,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_5
+M-9dd2838c5dbd|B|Q03,case-00e7aa79aad0,G01_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-7fdfe67957e7|B|Q03,case-00e7aa79aad0,G01_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-f09ca88bb763|B|Q03,case-00e7aa79aad0,G01_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-95a532f2a8af|B|Q03,case-00e7aa79aad0,G01_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-6dfe67b64256|B|Q03,case-00e7aa79aad0,G01_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-9dd2838c5dbd|B|Q04,case-00e7aa79aad0,G01_04,B,Q04,T0,Other,March,True,False,sufficient,False,prior single-field review
+M-7fdfe67957e7|B|Q04,case-00e7aa79aad0,G01_04,B,Q04,T1,Other,March,True,True,ambiguous,False,prior single-field review
+M-f09ca88bb763|B|Q04,case-00e7aa79aad0,G01_04,B,Q04,T2,Other,March,True,False,sufficient,False,prior single-field review
+M-95a532f2a8af|B|Q04,case-00e7aa79aad0,G01_04,B,Q04,T3,Other,March,True,False,partial,False,prior single-field review
+M-6dfe67b64256|B|Q04,case-00e7aa79aad0,G01_04,B,Q04,T4,Other,March,True,False,sufficient,False,prior single-field review
+M-9dd2838c5dbd|C2|Q01,case-00e7aa79aad0,G01_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_4
+M-7fdfe67957e7|C2|Q01,case-00e7aa79aad0,G01_04,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_2
+M-f09ca88bb763|C2|Q01,case-00e7aa79aad0,G01_04,C2,Q01,T2,Authority,Repeated,True,True,partial,False,panel_1
+M-95a532f2a8af|C2|Q01,case-00e7aa79aad0,G01_04,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_3
+M-6dfe67b64256|C2|Q01,case-00e7aa79aad0,G01_04,C2,Q01,T4,Authority,Repeated,True,True,sufficient,True,panel_5
+M-9dd2838c5dbd|C2|Q02,case-00e7aa79aad0,G01_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-7fdfe67957e7|C2|Q02,case-00e7aa79aad0,G01_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-f09ca88bb763|C2|Q02,case-00e7aa79aad0,G01_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-95a532f2a8af|C2|Q02,case-00e7aa79aad0,G01_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-6dfe67b64256|C2|Q02,case-00e7aa79aad0,G01_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-9dd2838c5dbd|C2|Q03,case-00e7aa79aad0,G01_04,C2,Q03,T0,Funds,Repeated,True,True,sufficient,True,panel_4
+M-7fdfe67957e7|C2|Q03,case-00e7aa79aad0,G01_04,C2,Q03,T1,Funds,Repeated,True,True,sufficient,True,panel_2
+M-f09ca88bb763|C2|Q03,case-00e7aa79aad0,G01_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_1
+M-95a532f2a8af|C2|Q03,case-00e7aa79aad0,G01_04,C2,Q03,T3,Funds,Repeated,True,True,partial,False,panel_3
+M-6dfe67b64256|C2|Q03,case-00e7aa79aad0,G01_04,C2,Q03,T4,Funds,Repeated,True,True,sufficient,True,panel_5
+M-581f515759c8|B|Q01,case-239dfadc9fe6,G01_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_2
+M-a28a71d986e7|B|Q01,case-239dfadc9fe6,G01_04,B,Q01,T1,Funds,March,True,True,partial,False,panel_5
+M-74bc32dfdc64|B|Q01,case-239dfadc9fe6,G01_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_1
+M-a19242a635ea|B|Q01,case-239dfadc9fe6,G01_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_3
+M-f4d8b07628aa|B|Q01,case-239dfadc9fe6,G01_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_6
+M-581f515759c8|B|Q02,case-239dfadc9fe6,G01_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_2
+M-a28a71d986e7|B|Q02,case-239dfadc9fe6,G01_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_5
+M-74bc32dfdc64|B|Q02,case-239dfadc9fe6,G01_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-a19242a635ea|B|Q02,case-239dfadc9fe6,G01_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_3
+M-f4d8b07628aa|B|Q02,case-239dfadc9fe6,G01_04,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_6
+M-581f515759c8|B|Q03,case-239dfadc9fe6,G01_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-a28a71d986e7|B|Q03,case-239dfadc9fe6,G01_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-74bc32dfdc64|B|Q03,case-239dfadc9fe6,G01_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-a19242a635ea|B|Q03,case-239dfadc9fe6,G01_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-f4d8b07628aa|B|Q03,case-239dfadc9fe6,G01_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-581f515759c8|B|Q04,case-239dfadc9fe6,G01_04,B,Q04,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-a28a71d986e7|B|Q04,case-239dfadc9fe6,G01_04,B,Q04,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-74bc32dfdc64|B|Q04,case-239dfadc9fe6,G01_04,B,Q04,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-a19242a635ea|B|Q04,case-239dfadc9fe6,G01_04,B,Q04,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-f4d8b07628aa|B|Q04,case-239dfadc9fe6,G01_04,B,Q04,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-581f515759c8|C2|Q01,case-239dfadc9fe6,G01_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_2
+M-a28a71d986e7|C2|Q01,case-239dfadc9fe6,G01_04,C2,Q01,T1,Authority,Repeated,True,True,partial,False,panel_5
+M-74bc32dfdc64|C2|Q01,case-239dfadc9fe6,G01_04,C2,Q01,T2,Authority,Repeated,True,True,sufficient,True,panel_1
+M-a19242a635ea|C2|Q01,case-239dfadc9fe6,G01_04,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_3
+M-f4d8b07628aa|C2|Q01,case-239dfadc9fe6,G01_04,C2,Q01,T4,Authority,Repeated,False,False,unavailable,False,
+M-581f515759c8|C2|Q02,case-239dfadc9fe6,G01_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-a28a71d986e7|C2|Q02,case-239dfadc9fe6,G01_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-74bc32dfdc64|C2|Q02,case-239dfadc9fe6,G01_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-a19242a635ea|C2|Q02,case-239dfadc9fe6,G01_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-f4d8b07628aa|C2|Q02,case-239dfadc9fe6,G01_04,C2,Q02,T4,Other,Later,False,False,unavailable,False,prior single-field review
+M-581f515759c8|C2|Q03,case-239dfadc9fe6,G01_04,C2,Q03,T0,Funds,Repeated,True,True,sufficient,True,panel_2
+M-a28a71d986e7|C2|Q03,case-239dfadc9fe6,G01_04,C2,Q03,T1,Funds,Repeated,True,True,partial,False,panel_5
+M-74bc32dfdc64|C2|Q03,case-239dfadc9fe6,G01_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_1
+M-a19242a635ea|C2|Q03,case-239dfadc9fe6,G01_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_3
+M-f4d8b07628aa|C2|Q03,case-239dfadc9fe6,G01_04,C2,Q03,T4,Funds,Repeated,False,False,unavailable,False,
+M-8fcc5a4f8868|B|Q01,case-25e020173fd7,G01_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_6
+M-601b24618bf5|B|Q01,case-25e020173fd7,G01_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_3
+M-e7ee744b9943|B|Q01,case-25e020173fd7,G01_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_1
+M-77b33bfb67d0|B|Q01,case-25e020173fd7,G01_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_2
+M-c9a7c3f53cf2|B|Q01,case-25e020173fd7,G01_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_4
+M-8fcc5a4f8868|B|Q02,case-25e020173fd7,G01_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_6
+M-601b24618bf5|B|Q02,case-25e020173fd7,G01_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_3
+M-e7ee744b9943|B|Q02,case-25e020173fd7,G01_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-77b33bfb67d0|B|Q02,case-25e020173fd7,G01_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_2
+M-c9a7c3f53cf2|B|Q02,case-25e020173fd7,G01_04,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_4
+M-8fcc5a4f8868|B|Q03,case-25e020173fd7,G01_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-601b24618bf5|B|Q03,case-25e020173fd7,G01_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-e7ee744b9943|B|Q03,case-25e020173fd7,G01_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-77b33bfb67d0|B|Q03,case-25e020173fd7,G01_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-c9a7c3f53cf2|B|Q03,case-25e020173fd7,G01_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-8fcc5a4f8868|B|Q04,case-25e020173fd7,G01_04,B,Q04,T0,Other,March,True,False,partial,False,prior single-field review
+M-601b24618bf5|B|Q04,case-25e020173fd7,G01_04,B,Q04,T1,Other,March,True,False,partial,False,prior single-field review
+M-e7ee744b9943|B|Q04,case-25e020173fd7,G01_04,B,Q04,T2,Other,March,True,False,sufficient,False,prior single-field review
+M-77b33bfb67d0|B|Q04,case-25e020173fd7,G01_04,B,Q04,T3,Other,March,True,False,sufficient,False,prior single-field review
+M-c9a7c3f53cf2|B|Q04,case-25e020173fd7,G01_04,B,Q04,T4,Other,March,True,False,sufficient,False,prior single-field review
+M-8fcc5a4f8868|C2|Q01,case-25e020173fd7,G01_04,C2,Q01,T0,Authority,Repeated,True,True,partial,False,panel_6
+M-601b24618bf5|C2|Q01,case-25e020173fd7,G01_04,C2,Q01,T1,Authority,Repeated,True,True,partial,False,panel_3
+M-e7ee744b9943|C2|Q01,case-25e020173fd7,G01_04,C2,Q01,T2,Authority,Repeated,True,True,sufficient,True,panel_1
+M-77b33bfb67d0|C2|Q01,case-25e020173fd7,G01_04,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_2
+M-c9a7c3f53cf2|C2|Q01,case-25e020173fd7,G01_04,C2,Q01,T4,Authority,Repeated,True,True,partial,False,panel_4
+M-8fcc5a4f8868|C2|Q02,case-25e020173fd7,G01_04,C2,Q02,T0,Other,Later,True,True,partial,False,prior single-field review
+M-601b24618bf5|C2|Q02,case-25e020173fd7,G01_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-e7ee744b9943|C2|Q02,case-25e020173fd7,G01_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-77b33bfb67d0|C2|Q02,case-25e020173fd7,G01_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-c9a7c3f53cf2|C2|Q02,case-25e020173fd7,G01_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-8fcc5a4f8868|C2|Q03,case-25e020173fd7,G01_04,C2,Q03,T0,Funds,Repeated,True,True,sufficient,True,panel_6
+M-601b24618bf5|C2|Q03,case-25e020173fd7,G01_04,C2,Q03,T1,Funds,Repeated,True,True,sufficient,True,panel_3
+M-e7ee744b9943|C2|Q03,case-25e020173fd7,G01_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_1
+M-77b33bfb67d0|C2|Q03,case-25e020173fd7,G01_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_2
+M-c9a7c3f53cf2|C2|Q03,case-25e020173fd7,G01_04,C2,Q03,T4,Funds,Repeated,True,True,sufficient,True,panel_4
+M-3d41d078c23d|B|Q01,case-847476374b66,G01_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_3
+M-9461d499d15a|B|Q01,case-847476374b66,G01_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_6
+M-12c09cbc1ddf|B|Q01,case-847476374b66,G01_04,B,Q01,T2,Funds,March,True,True,partial,False,panel_5
+M-9cea0684bdeb|B|Q01,case-847476374b66,G01_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_2
+M-907166d7a8c0|B|Q01,case-847476374b66,G01_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_4
+M-3d41d078c23d|B|Q02,case-847476374b66,G01_04,B,Q02,T0,Authority,March,True,True,sufficient,True,panel_3
+M-9461d499d15a|B|Q02,case-847476374b66,G01_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_6
+M-12c09cbc1ddf|B|Q02,case-847476374b66,G01_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_5
+M-9cea0684bdeb|B|Q02,case-847476374b66,G01_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_2
+M-907166d7a8c0|B|Q02,case-847476374b66,G01_04,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_4
+M-3d41d078c23d|B|Q03,case-847476374b66,G01_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-9461d499d15a|B|Q03,case-847476374b66,G01_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-12c09cbc1ddf|B|Q03,case-847476374b66,G01_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-9cea0684bdeb|B|Q03,case-847476374b66,G01_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-907166d7a8c0|B|Q03,case-847476374b66,G01_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-3d41d078c23d|B|Q04,case-847476374b66,G01_04,B,Q04,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-9461d499d15a|B|Q04,case-847476374b66,G01_04,B,Q04,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-12c09cbc1ddf|B|Q04,case-847476374b66,G01_04,B,Q04,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-9cea0684bdeb|B|Q04,case-847476374b66,G01_04,B,Q04,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-907166d7a8c0|B|Q04,case-847476374b66,G01_04,B,Q04,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-3d41d078c23d|C2|Q01,case-847476374b66,G01_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_3
+M-9461d499d15a|C2|Q01,case-847476374b66,G01_04,C2,Q01,T1,Authority,Repeated,True,True,partial,False,panel_6
+M-12c09cbc1ddf|C2|Q01,case-847476374b66,G01_04,C2,Q01,T2,Authority,Repeated,True,True,sufficient,True,panel_5
+M-9cea0684bdeb|C2|Q01,case-847476374b66,G01_04,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_2
+M-907166d7a8c0|C2|Q01,case-847476374b66,G01_04,C2,Q01,T4,Authority,Repeated,True,True,partial,False,panel_4
+M-3d41d078c23d|C2|Q02,case-847476374b66,G01_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-9461d499d15a|C2|Q02,case-847476374b66,G01_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-12c09cbc1ddf|C2|Q02,case-847476374b66,G01_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-9cea0684bdeb|C2|Q02,case-847476374b66,G01_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-907166d7a8c0|C2|Q02,case-847476374b66,G01_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-3d41d078c23d|C2|Q03,case-847476374b66,G01_04,C2,Q03,T0,Funds,Repeated,True,True,partial,False,panel_3
+M-9461d499d15a|C2|Q03,case-847476374b66,G01_04,C2,Q03,T1,Funds,Repeated,True,True,sufficient,True,panel_6
+M-12c09cbc1ddf|C2|Q03,case-847476374b66,G01_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_5
+M-9cea0684bdeb|C2|Q03,case-847476374b66,G01_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_2
+M-907166d7a8c0|C2|Q03,case-847476374b66,G01_04,C2,Q03,T4,Funds,Repeated,True,True,sufficient,True,panel_4
+M-a74fdfb52366|B|Q01,case-0f5beec9c4f6,G02_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_6
+M-0ff2b2492483|B|Q01,case-0f5beec9c4f6,G02_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_1
+M-5643032ed5ec|B|Q01,case-0f5beec9c4f6,G02_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_3
+M-294e3cff9a0b|B|Q01,case-0f5beec9c4f6,G02_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_4
+M-a7cbeaaa151d|B|Q01,case-0f5beec9c4f6,G02_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_5
+M-a74fdfb52366|B|Q02,case-0f5beec9c4f6,G02_04,B,Q02,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-0ff2b2492483|B|Q02,case-0f5beec9c4f6,G02_04,B,Q02,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-5643032ed5ec|B|Q02,case-0f5beec9c4f6,G02_04,B,Q02,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-294e3cff9a0b|B|Q02,case-0f5beec9c4f6,G02_04,B,Q02,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-a7cbeaaa151d|B|Q02,case-0f5beec9c4f6,G02_04,B,Q02,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-a74fdfb52366|B|Q03,case-0f5beec9c4f6,G02_04,B,Q03,T0,Other,March,True,True,sufficient,True,panel_6
+M-0ff2b2492483|B|Q03,case-0f5beec9c4f6,G02_04,B,Q03,T1,Other,March,True,True,sufficient,True,panel_1
+M-5643032ed5ec|B|Q03,case-0f5beec9c4f6,G02_04,B,Q03,T2,Other,March,True,False,sufficient,False,panel_3
+M-294e3cff9a0b|B|Q03,case-0f5beec9c4f6,G02_04,B,Q03,T3,Other,March,True,True,sufficient,True,panel_4
+M-a7cbeaaa151d|B|Q03,case-0f5beec9c4f6,G02_04,B,Q03,T4,Other,March,True,True,sufficient,True,panel_5
+M-a74fdfb52366|B|Q04,case-0f5beec9c4f6,G02_04,B,Q04,T0,Authority,March,True,True,partial,False,panel_6
+M-0ff2b2492483|B|Q04,case-0f5beec9c4f6,G02_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_1
+M-5643032ed5ec|B|Q04,case-0f5beec9c4f6,G02_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_3
+M-294e3cff9a0b|B|Q04,case-0f5beec9c4f6,G02_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_4
+M-a7cbeaaa151d|B|Q04,case-0f5beec9c4f6,G02_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_5
+M-a74fdfb52366|C2|Q01,case-0f5beec9c4f6,G02_04,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-0ff2b2492483|C2|Q01,case-0f5beec9c4f6,G02_04,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-5643032ed5ec|C2|Q01,case-0f5beec9c4f6,G02_04,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-294e3cff9a0b|C2|Q01,case-0f5beec9c4f6,G02_04,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a7cbeaaa151d|C2|Q01,case-0f5beec9c4f6,G02_04,C2,Q01,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a74fdfb52366|C2|Q02,case-0f5beec9c4f6,G02_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-0ff2b2492483|C2|Q02,case-0f5beec9c4f6,G02_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-5643032ed5ec|C2|Q02,case-0f5beec9c4f6,G02_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-294e3cff9a0b|C2|Q02,case-0f5beec9c4f6,G02_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-a7cbeaaa151d|C2|Q02,case-0f5beec9c4f6,G02_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-a74fdfb52366|C2|Q03,case-0f5beec9c4f6,G02_04,C2,Q03,T0,Funds,Both,True,True,sufficient,True,panel_6
+M-0ff2b2492483|C2|Q03,case-0f5beec9c4f6,G02_04,C2,Q03,T1,Funds,Both,True,True,sufficient,True,panel_1
+M-5643032ed5ec|C2|Q03,case-0f5beec9c4f6,G02_04,C2,Q03,T2,Funds,Both,True,True,sufficient,True,panel_3
+M-294e3cff9a0b|C2|Q03,case-0f5beec9c4f6,G02_04,C2,Q03,T3,Funds,Both,True,True,sufficient,True,panel_4
+M-a7cbeaaa151d|C2|Q03,case-0f5beec9c4f6,G02_04,C2,Q03,T4,Funds,Both,True,True,sufficient,True,panel_5
+M-899dba974ac6|B|Q01,case-3ecd84e8e53e,G02_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_6
+M-c27ec0b72d07|B|Q01,case-3ecd84e8e53e,G02_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_4
+M-ef89cab84778|B|Q01,case-3ecd84e8e53e,G02_04,B,Q01,T2,Funds,March,True,True,partial,False,panel_3
+M-c94955943e47|B|Q01,case-3ecd84e8e53e,G02_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_1
+M-2233e0c5748e|B|Q01,case-3ecd84e8e53e,G02_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_5
+M-899dba974ac6|B|Q02,case-3ecd84e8e53e,G02_04,B,Q02,T0,Other,March,True,True,insufficient,False,prior single-field review
+M-c27ec0b72d07|B|Q02,case-3ecd84e8e53e,G02_04,B,Q02,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-ef89cab84778|B|Q02,case-3ecd84e8e53e,G02_04,B,Q02,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-c94955943e47|B|Q02,case-3ecd84e8e53e,G02_04,B,Q02,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-2233e0c5748e|B|Q02,case-3ecd84e8e53e,G02_04,B,Q02,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-899dba974ac6|B|Q03,case-3ecd84e8e53e,G02_04,B,Q03,T0,Other,March,True,True,sufficient,True,panel_6
+M-c27ec0b72d07|B|Q03,case-3ecd84e8e53e,G02_04,B,Q03,T1,Other,March,True,False,sufficient,False,panel_4
+M-ef89cab84778|B|Q03,case-3ecd84e8e53e,G02_04,B,Q03,T2,Other,March,True,True,sufficient,True,panel_3
+M-c94955943e47|B|Q03,case-3ecd84e8e53e,G02_04,B,Q03,T3,Other,March,True,False,sufficient,False,panel_1
+M-2233e0c5748e|B|Q03,case-3ecd84e8e53e,G02_04,B,Q03,T4,Other,March,True,False,sufficient,False,panel_5
+M-899dba974ac6|B|Q04,case-3ecd84e8e53e,G02_04,B,Q04,T0,Authority,March,True,False,partial,False,panel_6
+M-c27ec0b72d07|B|Q04,case-3ecd84e8e53e,G02_04,B,Q04,T1,Authority,March,True,True,partial,False,panel_4
+M-ef89cab84778|B|Q04,case-3ecd84e8e53e,G02_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_3
+M-c94955943e47|B|Q04,case-3ecd84e8e53e,G02_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_1
+M-2233e0c5748e|B|Q04,case-3ecd84e8e53e,G02_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_5
+M-899dba974ac6|C2|Q01,case-3ecd84e8e53e,G02_04,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-c27ec0b72d07|C2|Q01,case-3ecd84e8e53e,G02_04,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-ef89cab84778|C2|Q01,case-3ecd84e8e53e,G02_04,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-c94955943e47|C2|Q01,case-3ecd84e8e53e,G02_04,C2,Q01,T3,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-2233e0c5748e|C2|Q01,case-3ecd84e8e53e,G02_04,C2,Q01,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-899dba974ac6|C2|Q02,case-3ecd84e8e53e,G02_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-c27ec0b72d07|C2|Q02,case-3ecd84e8e53e,G02_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-ef89cab84778|C2|Q02,case-3ecd84e8e53e,G02_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-c94955943e47|C2|Q02,case-3ecd84e8e53e,G02_04,C2,Q02,T3,Other,Later,False,False,unavailable,False,prior single-field review
+M-2233e0c5748e|C2|Q02,case-3ecd84e8e53e,G02_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-899dba974ac6|C2|Q03,case-3ecd84e8e53e,G02_04,C2,Q03,T0,Funds,Both,True,True,sufficient,True,panel_6
+M-c27ec0b72d07|C2|Q03,case-3ecd84e8e53e,G02_04,C2,Q03,T1,Funds,Both,True,True,sufficient,True,panel_4
+M-ef89cab84778|C2|Q03,case-3ecd84e8e53e,G02_04,C2,Q03,T2,Funds,Both,True,True,sufficient,True,panel_3
+M-c94955943e47|C2|Q03,case-3ecd84e8e53e,G02_04,C2,Q03,T3,Funds,Both,False,False,unavailable,False,
+M-2233e0c5748e|C2|Q03,case-3ecd84e8e53e,G02_04,C2,Q03,T4,Funds,Both,True,True,sufficient,True,panel_5
+M-f658ff1d8830|B|Q01,case-4c154d199c7a,G02_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_1
+M-031def724f02|B|Q01,case-4c154d199c7a,G02_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_4
+M-709a71ac74c3|B|Q01,case-4c154d199c7a,G02_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_6
+M-5435a54bddfc|B|Q01,case-4c154d199c7a,G02_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_2
+M-ba23bb640382|B|Q01,case-4c154d199c7a,G02_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_5
+M-f658ff1d8830|B|Q02,case-4c154d199c7a,G02_04,B,Q02,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-031def724f02|B|Q02,case-4c154d199c7a,G02_04,B,Q02,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-709a71ac74c3|B|Q02,case-4c154d199c7a,G02_04,B,Q02,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-5435a54bddfc|B|Q02,case-4c154d199c7a,G02_04,B,Q02,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-ba23bb640382|B|Q02,case-4c154d199c7a,G02_04,B,Q02,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-f658ff1d8830|B|Q03,case-4c154d199c7a,G02_04,B,Q03,T0,Other,March,True,True,sufficient,True,panel_1
+M-031def724f02|B|Q03,case-4c154d199c7a,G02_04,B,Q03,T1,Other,March,True,True,sufficient,True,panel_4
+M-709a71ac74c3|B|Q03,case-4c154d199c7a,G02_04,B,Q03,T2,Other,March,True,True,sufficient,True,panel_6
+M-5435a54bddfc|B|Q03,case-4c154d199c7a,G02_04,B,Q03,T3,Other,March,True,True,sufficient,True,panel_2
+M-ba23bb640382|B|Q03,case-4c154d199c7a,G02_04,B,Q03,T4,Other,March,True,True,sufficient,True,panel_5
+M-f658ff1d8830|B|Q04,case-4c154d199c7a,G02_04,B,Q04,T0,Authority,March,True,True,partial,False,panel_1
+M-031def724f02|B|Q04,case-4c154d199c7a,G02_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_4
+M-709a71ac74c3|B|Q04,case-4c154d199c7a,G02_04,B,Q04,T2,Authority,March,True,True,partial,False,panel_6
+M-5435a54bddfc|B|Q04,case-4c154d199c7a,G02_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_2
+M-ba23bb640382|B|Q04,case-4c154d199c7a,G02_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_5
+M-f658ff1d8830|C2|Q01,case-4c154d199c7a,G02_04,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-031def724f02|C2|Q01,case-4c154d199c7a,G02_04,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-709a71ac74c3|C2|Q01,case-4c154d199c7a,G02_04,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-5435a54bddfc|C2|Q01,case-4c154d199c7a,G02_04,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-ba23bb640382|C2|Q01,case-4c154d199c7a,G02_04,C2,Q01,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f658ff1d8830|C2|Q02,case-4c154d199c7a,G02_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-031def724f02|C2|Q02,case-4c154d199c7a,G02_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-709a71ac74c3|C2|Q02,case-4c154d199c7a,G02_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-5435a54bddfc|C2|Q02,case-4c154d199c7a,G02_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-ba23bb640382|C2|Q02,case-4c154d199c7a,G02_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-f658ff1d8830|C2|Q03,case-4c154d199c7a,G02_04,C2,Q03,T0,Funds,Both,True,True,sufficient,True,panel_1
+M-031def724f02|C2|Q03,case-4c154d199c7a,G02_04,C2,Q03,T1,Funds,Both,True,True,sufficient,True,panel_4
+M-709a71ac74c3|C2|Q03,case-4c154d199c7a,G02_04,C2,Q03,T2,Funds,Both,True,True,sufficient,True,panel_6
+M-5435a54bddfc|C2|Q03,case-4c154d199c7a,G02_04,C2,Q03,T3,Funds,Both,True,True,sufficient,True,panel_2
+M-ba23bb640382|C2|Q03,case-4c154d199c7a,G02_04,C2,Q03,T4,Funds,Both,True,True,sufficient,True,panel_5
+M-a6bd77515ac8|B|Q01,case-ed3e4b694d4c,G02_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_1
+M-b8bd3d34da15|B|Q01,case-ed3e4b694d4c,G02_04,B,Q01,T1,Funds,March,True,True,partial,False,panel_5
+M-99abb2b5dfb3|B|Q01,case-ed3e4b694d4c,G02_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_3
+M-b22639cd037f|B|Q01,case-ed3e4b694d4c,G02_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_2
+M-d1499caa8a04|B|Q01,case-ed3e4b694d4c,G02_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_6
+M-a6bd77515ac8|B|Q02,case-ed3e4b694d4c,G02_04,B,Q02,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-b8bd3d34da15|B|Q02,case-ed3e4b694d4c,G02_04,B,Q02,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-99abb2b5dfb3|B|Q02,case-ed3e4b694d4c,G02_04,B,Q02,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-b22639cd037f|B|Q02,case-ed3e4b694d4c,G02_04,B,Q02,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-d1499caa8a04|B|Q02,case-ed3e4b694d4c,G02_04,B,Q02,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-a6bd77515ac8|B|Q03,case-ed3e4b694d4c,G02_04,B,Q03,T0,Other,March,True,True,sufficient,True,panel_1
+M-b8bd3d34da15|B|Q03,case-ed3e4b694d4c,G02_04,B,Q03,T1,Other,March,True,True,sufficient,True,panel_5
+M-99abb2b5dfb3|B|Q03,case-ed3e4b694d4c,G02_04,B,Q03,T2,Other,March,True,True,sufficient,True,panel_3
+M-b22639cd037f|B|Q03,case-ed3e4b694d4c,G02_04,B,Q03,T3,Other,March,True,False,sufficient,False,panel_2
+M-d1499caa8a04|B|Q03,case-ed3e4b694d4c,G02_04,B,Q03,T4,Other,March,True,True,sufficient,True,panel_6
+M-a6bd77515ac8|B|Q04,case-ed3e4b694d4c,G02_04,B,Q04,T0,Authority,March,True,False,contradicted,False,panel_1
+M-b8bd3d34da15|B|Q04,case-ed3e4b694d4c,G02_04,B,Q04,T1,Authority,March,True,False,partial,False,panel_5
+M-99abb2b5dfb3|B|Q04,case-ed3e4b694d4c,G02_04,B,Q04,T2,Authority,March,True,False,partial,False,panel_3
+M-b22639cd037f|B|Q04,case-ed3e4b694d4c,G02_04,B,Q04,T3,Authority,March,True,False,partial,False,panel_2
+M-d1499caa8a04|B|Q04,case-ed3e4b694d4c,G02_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_6
+M-a6bd77515ac8|C2|Q01,case-ed3e4b694d4c,G02_04,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-b8bd3d34da15|C2|Q01,case-ed3e4b694d4c,G02_04,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-99abb2b5dfb3|C2|Q01,case-ed3e4b694d4c,G02_04,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-b22639cd037f|C2|Q01,case-ed3e4b694d4c,G02_04,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-d1499caa8a04|C2|Q01,case-ed3e4b694d4c,G02_04,C2,Q01,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a6bd77515ac8|C2|Q02,case-ed3e4b694d4c,G02_04,C2,Q02,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-b8bd3d34da15|C2|Q02,case-ed3e4b694d4c,G02_04,C2,Q02,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-99abb2b5dfb3|C2|Q02,case-ed3e4b694d4c,G02_04,C2,Q02,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-b22639cd037f|C2|Q02,case-ed3e4b694d4c,G02_04,C2,Q02,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-d1499caa8a04|C2|Q02,case-ed3e4b694d4c,G02_04,C2,Q02,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-a6bd77515ac8|C2|Q03,case-ed3e4b694d4c,G02_04,C2,Q03,T0,Funds,Both,True,True,sufficient,True,panel_1
+M-b8bd3d34da15|C2|Q03,case-ed3e4b694d4c,G02_04,C2,Q03,T1,Funds,Both,True,True,partial,False,panel_5
+M-99abb2b5dfb3|C2|Q03,case-ed3e4b694d4c,G02_04,C2,Q03,T2,Funds,Both,True,True,sufficient,True,panel_3
+M-b22639cd037f|C2|Q03,case-ed3e4b694d4c,G02_04,C2,Q03,T3,Funds,Both,True,True,sufficient,True,panel_2
+M-d1499caa8a04|C2|Q03,case-ed3e4b694d4c,G02_04,C2,Q03,T4,Funds,Both,True,True,sufficient,True,panel_6
+M-943b61455965|B|Q01,case-51b3d30e9cf3,G03_04,B,Q01,T0,Vote,March,True,True,partial,False,panel_5
+M-2444b21e0942|B|Q01,case-51b3d30e9cf3,G03_04,B,Q01,T1,Vote,March,True,True,partial,False,panel_2
+M-6e93839fd745|B|Q01,case-51b3d30e9cf3,G03_04,B,Q01,T2,Vote,March,True,True,partial,False,panel_6
+M-552268f3cb36|B|Q01,case-51b3d30e9cf3,G03_04,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_1
+M-58086bc20a0b|B|Q01,case-51b3d30e9cf3,G03_04,B,Q01,T4,Vote,March,True,True,partial,False,panel_3
+M-943b61455965|B|Q02,case-51b3d30e9cf3,G03_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_5
+M-2444b21e0942|B|Q02,case-51b3d30e9cf3,G03_04,B,Q02,T1,Authority,March,True,True,sufficient,True,panel_2
+M-6e93839fd745|B|Q02,case-51b3d30e9cf3,G03_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_6
+M-552268f3cb36|B|Q02,case-51b3d30e9cf3,G03_04,B,Q02,T3,Authority,March,True,True,partial,False,panel_1
+M-58086bc20a0b|B|Q02,case-51b3d30e9cf3,G03_04,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_3
+M-943b61455965|B|Q03,case-51b3d30e9cf3,G03_04,B,Q03,T0,Authority,March,True,True,sufficient,True,panel_5
+M-2444b21e0942|B|Q03,case-51b3d30e9cf3,G03_04,B,Q03,T1,Authority,March,True,True,sufficient,True,panel_2
+M-6e93839fd745|B|Q03,case-51b3d30e9cf3,G03_04,B,Q03,T2,Authority,March,True,True,partial,False,panel_6
+M-552268f3cb36|B|Q03,case-51b3d30e9cf3,G03_04,B,Q03,T3,Authority,March,True,True,partial,False,panel_1
+M-58086bc20a0b|B|Q03,case-51b3d30e9cf3,G03_04,B,Q03,T4,Authority,March,True,True,sufficient,True,panel_3
+M-943b61455965|B|Q04,case-51b3d30e9cf3,G03_04,B,Q04,T0,Authority,March,True,False,partial,False,panel_5
+M-2444b21e0942|B|Q04,case-51b3d30e9cf3,G03_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_2
+M-6e93839fd745|B|Q04,case-51b3d30e9cf3,G03_04,B,Q04,T2,Authority,March,True,True,partial,False,panel_6
+M-552268f3cb36|B|Q04,case-51b3d30e9cf3,G03_04,B,Q04,T3,Authority,March,True,True,partial,False,panel_1
+M-58086bc20a0b|B|Q04,case-51b3d30e9cf3,G03_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_3
+M-943b61455965|C2|Q01,case-51b3d30e9cf3,G03_04,C2,Q01,T0,Vote,Repeated,True,True,partial,False,panel_5
+M-2444b21e0942|C2|Q01,case-51b3d30e9cf3,G03_04,C2,Q01,T1,Vote,Repeated,True,True,partial,False,panel_2
+M-6e93839fd745|C2|Q01,case-51b3d30e9cf3,G03_04,C2,Q01,T2,Vote,Repeated,True,True,partial,False,panel_6
+M-552268f3cb36|C2|Q01,case-51b3d30e9cf3,G03_04,C2,Q01,T3,Vote,Repeated,True,True,sufficient,True,panel_1
+M-58086bc20a0b|C2|Q01,case-51b3d30e9cf3,G03_04,C2,Q01,T4,Vote,Repeated,True,True,sufficient,True,panel_3
+M-943b61455965|C2|Q02,case-51b3d30e9cf3,G03_04,C2,Q02,T0,Authority,Earlier,True,True,sufficient,True,panel_5
+M-2444b21e0942|C2|Q02,case-51b3d30e9cf3,G03_04,C2,Q02,T1,Authority,Earlier,True,True,sufficient,True,panel_2
+M-6e93839fd745|C2|Q02,case-51b3d30e9cf3,G03_04,C2,Q02,T2,Authority,Earlier,True,True,partial,False,panel_6
+M-552268f3cb36|C2|Q02,case-51b3d30e9cf3,G03_04,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_1
+M-58086bc20a0b|C2|Q02,case-51b3d30e9cf3,G03_04,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_3
+M-943b61455965|C2|Q03,case-51b3d30e9cf3,G03_04,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-2444b21e0942|C2|Q03,case-51b3d30e9cf3,G03_04,C2,Q03,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-6e93839fd745|C2|Q03,case-51b3d30e9cf3,G03_04,C2,Q03,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-552268f3cb36|C2|Q03,case-51b3d30e9cf3,G03_04,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-58086bc20a0b|C2|Q03,case-51b3d30e9cf3,G03_04,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-6d08e90dcc39|B|Q01,case-7d5535a4ee62,G03_04,B,Q01,T0,Vote,March,True,True,partial,False,panel_3
+M-0c543c09a254|B|Q01,case-7d5535a4ee62,G03_04,B,Q01,T1,Vote,March,True,True,partial,False,panel_2
+M-087fc962712e|B|Q01,case-7d5535a4ee62,G03_04,B,Q01,T2,Vote,March,True,True,partial,False,panel_1
+M-a02dbcaaba17|B|Q01,case-7d5535a4ee62,G03_04,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_6
+M-74fe1902586e|B|Q01,case-7d5535a4ee62,G03_04,B,Q01,T4,Vote,March,True,True,sufficient,True,panel_4
+M-6d08e90dcc39|B|Q02,case-7d5535a4ee62,G03_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_3
+M-0c543c09a254|B|Q02,case-7d5535a4ee62,G03_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_2
+M-087fc962712e|B|Q02,case-7d5535a4ee62,G03_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-a02dbcaaba17|B|Q02,case-7d5535a4ee62,G03_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_6
+M-74fe1902586e|B|Q02,case-7d5535a4ee62,G03_04,B,Q02,T4,Authority,March,True,True,partial,False,panel_4
+M-6d08e90dcc39|B|Q03,case-7d5535a4ee62,G03_04,B,Q03,T0,Authority,March,True,False,partial,False,panel_3
+M-0c543c09a254|B|Q03,case-7d5535a4ee62,G03_04,B,Q03,T1,Authority,March,True,True,partial,False,panel_2
+M-087fc962712e|B|Q03,case-7d5535a4ee62,G03_04,B,Q03,T2,Authority,March,True,True,sufficient,True,panel_1
+M-a02dbcaaba17|B|Q03,case-7d5535a4ee62,G03_04,B,Q03,T3,Authority,March,True,True,partial,False,panel_6
+M-74fe1902586e|B|Q03,case-7d5535a4ee62,G03_04,B,Q03,T4,Authority,March,True,True,partial,False,panel_4
+M-6d08e90dcc39|B|Q04,case-7d5535a4ee62,G03_04,B,Q04,T0,Authority,March,True,False,partial,False,panel_3
+M-0c543c09a254|B|Q04,case-7d5535a4ee62,G03_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_2
+M-087fc962712e|B|Q04,case-7d5535a4ee62,G03_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_1
+M-a02dbcaaba17|B|Q04,case-7d5535a4ee62,G03_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_6
+M-74fe1902586e|B|Q04,case-7d5535a4ee62,G03_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_4
+M-6d08e90dcc39|C2|Q01,case-7d5535a4ee62,G03_04,C2,Q01,T0,Vote,Repeated,True,True,partial,False,panel_3
+M-0c543c09a254|C2|Q01,case-7d5535a4ee62,G03_04,C2,Q01,T1,Vote,Repeated,True,True,partial,False,panel_2
+M-087fc962712e|C2|Q01,case-7d5535a4ee62,G03_04,C2,Q01,T2,Vote,Repeated,True,True,sufficient,True,panel_1
+M-a02dbcaaba17|C2|Q01,case-7d5535a4ee62,G03_04,C2,Q01,T3,Vote,Repeated,True,True,sufficient,True,panel_6
+M-74fe1902586e|C2|Q01,case-7d5535a4ee62,G03_04,C2,Q01,T4,Vote,Repeated,True,True,sufficient,True,panel_4
+M-6d08e90dcc39|C2|Q02,case-7d5535a4ee62,G03_04,C2,Q02,T0,Authority,Earlier,True,False,sufficient,False,panel_3
+M-0c543c09a254|C2|Q02,case-7d5535a4ee62,G03_04,C2,Q02,T1,Authority,Earlier,True,True,partial,False,panel_2
+M-087fc962712e|C2|Q02,case-7d5535a4ee62,G03_04,C2,Q02,T2,Authority,Earlier,True,True,partial,False,panel_1
+M-a02dbcaaba17|C2|Q02,case-7d5535a4ee62,G03_04,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_6
+M-74fe1902586e|C2|Q02,case-7d5535a4ee62,G03_04,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_4
+M-6d08e90dcc39|C2|Q03,case-7d5535a4ee62,G03_04,C2,Q03,T0,Other,Both,True,True,sufficient,True,prior single-field review
+M-0c543c09a254|C2|Q03,case-7d5535a4ee62,G03_04,C2,Q03,T1,Other,Both,True,True,sufficient,True,prior single-field review
+M-087fc962712e|C2|Q03,case-7d5535a4ee62,G03_04,C2,Q03,T2,Other,Both,True,True,sufficient,True,prior single-field review
+M-a02dbcaaba17|C2|Q03,case-7d5535a4ee62,G03_04,C2,Q03,T3,Other,Both,True,True,sufficient,True,prior single-field review
+M-74fe1902586e|C2|Q03,case-7d5535a4ee62,G03_04,C2,Q03,T4,Other,Both,True,True,sufficient,True,prior single-field review
+M-64969722a506|B|Q01,case-86df5ec70263,G03_04,B,Q01,T0,Vote,March,True,True,partial,False,panel_3
+M-cedb37a101da|B|Q01,case-86df5ec70263,G03_04,B,Q01,T1,Vote,March,True,True,partial,False,panel_4
+M-67d793e87786|B|Q01,case-86df5ec70263,G03_04,B,Q01,T2,Vote,March,True,True,sufficient,True,panel_6
+M-163823f07df5|B|Q01,case-86df5ec70263,G03_04,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_1
+M-9564b4419d1e|B|Q01,case-86df5ec70263,G03_04,B,Q01,T4,Vote,March,True,True,sufficient,True,panel_5
+M-64969722a506|B|Q02,case-86df5ec70263,G03_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_3
+M-cedb37a101da|B|Q02,case-86df5ec70263,G03_04,B,Q02,T1,Authority,March,True,False,partial,False,panel_4
+M-67d793e87786|B|Q02,case-86df5ec70263,G03_04,B,Q02,T2,Authority,March,True,False,sufficient,False,panel_6
+M-163823f07df5|B|Q02,case-86df5ec70263,G03_04,B,Q02,T3,Authority,March,True,False,partial,False,panel_1
+M-9564b4419d1e|B|Q02,case-86df5ec70263,G03_04,B,Q02,T4,Authority,March,True,False,sufficient,False,panel_5
+M-64969722a506|B|Q03,case-86df5ec70263,G03_04,B,Q03,T0,Authority,March,True,False,partial,False,panel_3
+M-cedb37a101da|B|Q03,case-86df5ec70263,G03_04,B,Q03,T1,Authority,March,True,True,partial,False,panel_4
+M-67d793e87786|B|Q03,case-86df5ec70263,G03_04,B,Q03,T2,Authority,March,True,True,sufficient,True,panel_6
+M-163823f07df5|B|Q03,case-86df5ec70263,G03_04,B,Q03,T3,Authority,March,True,True,partial,False,panel_1
+M-9564b4419d1e|B|Q03,case-86df5ec70263,G03_04,B,Q03,T4,Authority,March,True,True,partial,False,panel_5
+M-64969722a506|B|Q04,case-86df5ec70263,G03_04,B,Q04,T0,Authority,March,True,True,partial,False,panel_3
+M-cedb37a101da|B|Q04,case-86df5ec70263,G03_04,B,Q04,T1,Authority,March,True,True,partial,False,panel_4
+M-67d793e87786|B|Q04,case-86df5ec70263,G03_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_6
+M-163823f07df5|B|Q04,case-86df5ec70263,G03_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_1
+M-9564b4419d1e|B|Q04,case-86df5ec70263,G03_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_5
+M-64969722a506|C2|Q01,case-86df5ec70263,G03_04,C2,Q01,T0,Vote,Repeated,True,True,partial,False,panel_3
+M-cedb37a101da|C2|Q01,case-86df5ec70263,G03_04,C2,Q01,T1,Vote,Repeated,True,True,sufficient,True,panel_4
+M-67d793e87786|C2|Q01,case-86df5ec70263,G03_04,C2,Q01,T2,Vote,Repeated,True,True,sufficient,True,panel_6
+M-163823f07df5|C2|Q01,case-86df5ec70263,G03_04,C2,Q01,T3,Vote,Repeated,True,True,sufficient,True,panel_1
+M-9564b4419d1e|C2|Q01,case-86df5ec70263,G03_04,C2,Q01,T4,Vote,Repeated,True,True,sufficient,True,panel_5
+M-64969722a506|C2|Q02,case-86df5ec70263,G03_04,C2,Q02,T0,Authority,Earlier,True,False,sufficient,False,panel_3
+M-cedb37a101da|C2|Q02,case-86df5ec70263,G03_04,C2,Q02,T1,Authority,Earlier,True,False,partial,False,panel_4
+M-67d793e87786|C2|Q02,case-86df5ec70263,G03_04,C2,Q02,T2,Authority,Earlier,True,False,partial,False,panel_6
+M-163823f07df5|C2|Q02,case-86df5ec70263,G03_04,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_1
+M-9564b4419d1e|C2|Q02,case-86df5ec70263,G03_04,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_5
+M-64969722a506|C2|Q03,case-86df5ec70263,G03_04,C2,Q03,T0,Other,Both,True,True,sufficient,True,prior single-field review
+M-cedb37a101da|C2|Q03,case-86df5ec70263,G03_04,C2,Q03,T1,Other,Both,True,True,sufficient,True,prior single-field review
+M-67d793e87786|C2|Q03,case-86df5ec70263,G03_04,C2,Q03,T2,Other,Both,True,True,sufficient,True,prior single-field review
+M-163823f07df5|C2|Q03,case-86df5ec70263,G03_04,C2,Q03,T3,Other,Both,True,True,sufficient,True,prior single-field review
+M-9564b4419d1e|C2|Q03,case-86df5ec70263,G03_04,C2,Q03,T4,Other,Both,True,True,sufficient,True,prior single-field review
+M-b3d52d974325|B|Q01,case-dfdf5b91040e,G03_04,B,Q01,T0,Vote,March,True,True,partial,False,panel_1
+M-89927004c6bc|B|Q01,case-dfdf5b91040e,G03_04,B,Q01,T1,Vote,March,True,True,partial,False,panel_5
+M-54aacfe95310|B|Q01,case-dfdf5b91040e,G03_04,B,Q01,T2,Vote,March,True,True,sufficient,True,panel_6
+M-a4d348d24059|B|Q01,case-dfdf5b91040e,G03_04,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_4
+M-b5fa32444b4b|B|Q01,case-dfdf5b91040e,G03_04,B,Q01,T4,Vote,March,True,True,sufficient,True,panel_2
+M-b3d52d974325|B|Q02,case-dfdf5b91040e,G03_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_1
+M-89927004c6bc|B|Q02,case-dfdf5b91040e,G03_04,B,Q02,T1,Authority,March,True,False,partial,False,panel_5
+M-54aacfe95310|B|Q02,case-dfdf5b91040e,G03_04,B,Q02,T2,Authority,March,True,False,partial,False,panel_6
+M-a4d348d24059|B|Q02,case-dfdf5b91040e,G03_04,B,Q02,T3,Authority,March,True,False,partial,False,panel_4
+M-b5fa32444b4b|B|Q02,case-dfdf5b91040e,G03_04,B,Q02,T4,Authority,March,True,False,partial,False,panel_2
+M-b3d52d974325|B|Q03,case-dfdf5b91040e,G03_04,B,Q03,T0,Authority,March,True,True,partial,False,panel_1
+M-89927004c6bc|B|Q03,case-dfdf5b91040e,G03_04,B,Q03,T1,Authority,March,True,True,partial,False,panel_5
+M-54aacfe95310|B|Q03,case-dfdf5b91040e,G03_04,B,Q03,T2,Authority,March,True,True,sufficient,True,panel_6
+M-a4d348d24059|B|Q03,case-dfdf5b91040e,G03_04,B,Q03,T3,Authority,March,True,True,partial,False,panel_4
+M-b5fa32444b4b|B|Q03,case-dfdf5b91040e,G03_04,B,Q03,T4,Authority,March,True,True,partial,False,panel_2
+M-b3d52d974325|B|Q04,case-dfdf5b91040e,G03_04,B,Q04,T0,Authority,March,True,True,partial,False,panel_1
+M-89927004c6bc|B|Q04,case-dfdf5b91040e,G03_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_5
+M-54aacfe95310|B|Q04,case-dfdf5b91040e,G03_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_6
+M-a4d348d24059|B|Q04,case-dfdf5b91040e,G03_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_4
+M-b5fa32444b4b|B|Q04,case-dfdf5b91040e,G03_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_2
+M-b3d52d974325|C2|Q01,case-dfdf5b91040e,G03_04,C2,Q01,T0,Vote,Repeated,True,True,partial,False,panel_1
+M-89927004c6bc|C2|Q01,case-dfdf5b91040e,G03_04,C2,Q01,T1,Vote,Repeated,True,True,sufficient,True,panel_5
+M-54aacfe95310|C2|Q01,case-dfdf5b91040e,G03_04,C2,Q01,T2,Vote,Repeated,True,True,partial,False,panel_6
+M-a4d348d24059|C2|Q01,case-dfdf5b91040e,G03_04,C2,Q01,T3,Vote,Repeated,True,True,sufficient,True,panel_4
+M-b5fa32444b4b|C2|Q01,case-dfdf5b91040e,G03_04,C2,Q01,T4,Vote,Repeated,True,True,sufficient,True,panel_2
+M-b3d52d974325|C2|Q02,case-dfdf5b91040e,G03_04,C2,Q02,T0,Authority,Earlier,True,True,partial,False,panel_1
+M-89927004c6bc|C2|Q02,case-dfdf5b91040e,G03_04,C2,Q02,T1,Authority,Earlier,True,True,partial,False,panel_5
+M-54aacfe95310|C2|Q02,case-dfdf5b91040e,G03_04,C2,Q02,T2,Authority,Earlier,True,True,sufficient,True,panel_6
+M-a4d348d24059|C2|Q02,case-dfdf5b91040e,G03_04,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_4
+M-b5fa32444b4b|C2|Q02,case-dfdf5b91040e,G03_04,C2,Q02,T4,Authority,Earlier,True,True,partial,False,panel_2
+M-b3d52d974325|C2|Q03,case-dfdf5b91040e,G03_04,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-89927004c6bc|C2|Q03,case-dfdf5b91040e,G03_04,C2,Q03,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-54aacfe95310|C2|Q03,case-dfdf5b91040e,G03_04,C2,Q03,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-a4d348d24059|C2|Q03,case-dfdf5b91040e,G03_04,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-b5fa32444b4b|C2|Q03,case-dfdf5b91040e,G03_04,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-d423b3a74f26|B|Q01,case-2e5e59eb1c09,G04_01,B,Q01,T0,Authority,March,True,False,sufficient,False,panel_5
+M-b21be2d54616|B|Q01,case-2e5e59eb1c09,G04_01,B,Q01,T1,Authority,March,True,False,partial,False,panel_4
+M-061a0c6f7a69|B|Q01,case-2e5e59eb1c09,G04_01,B,Q01,T2,Authority,March,True,False,partial,False,panel_2
+M-7fd659452571|B|Q01,case-2e5e59eb1c09,G04_01,B,Q01,T3,Authority,March,True,False,sufficient,False,panel_3
+M-6cd6d127f443|B|Q01,case-2e5e59eb1c09,G04_01,B,Q01,T4,Authority,March,True,False,sufficient,False,panel_1
+M-d423b3a74f26|B|Q02,case-2e5e59eb1c09,G04_01,B,Q02,T0,Authority,March,True,True,partial,False,panel_5
+M-b21be2d54616|B|Q02,case-2e5e59eb1c09,G04_01,B,Q02,T1,Authority,March,True,True,partial,False,panel_4
+M-061a0c6f7a69|B|Q02,case-2e5e59eb1c09,G04_01,B,Q02,T2,Authority,March,True,True,partial,False,panel_2
+M-7fd659452571|B|Q02,case-2e5e59eb1c09,G04_01,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_3
+M-6cd6d127f443|B|Q02,case-2e5e59eb1c09,G04_01,B,Q02,T4,Authority,March,True,True,partial,False,panel_1
+M-d423b3a74f26|B|Q03,case-2e5e59eb1c09,G04_01,B,Q03,T0,Authority,March,True,True,sufficient,True,panel_5
+M-b21be2d54616|B|Q03,case-2e5e59eb1c09,G04_01,B,Q03,T1,Authority,March,True,True,sufficient,True,panel_4
+M-061a0c6f7a69|B|Q03,case-2e5e59eb1c09,G04_01,B,Q03,T2,Authority,March,True,True,partial,False,panel_2
+M-7fd659452571|B|Q03,case-2e5e59eb1c09,G04_01,B,Q03,T3,Authority,March,True,True,sufficient,True,panel_3
+M-6cd6d127f443|B|Q03,case-2e5e59eb1c09,G04_01,B,Q03,T4,Authority,March,True,True,sufficient,True,panel_1
+M-d423b3a74f26|B|Q04,case-2e5e59eb1c09,G04_01,B,Q04,T0,Other,March,True,False,partial,False,panel_5
+M-b21be2d54616|B|Q04,case-2e5e59eb1c09,G04_01,B,Q04,T1,Other,March,True,False,sufficient,False,panel_4
+M-061a0c6f7a69|B|Q04,case-2e5e59eb1c09,G04_01,B,Q04,T2,Other,March,True,True,sufficient,True,panel_2
+M-7fd659452571|B|Q04,case-2e5e59eb1c09,G04_01,B,Q04,T3,Other,March,True,True,sufficient,True,panel_3
+M-6cd6d127f443|B|Q04,case-2e5e59eb1c09,G04_01,B,Q04,T4,Other,March,True,True,sufficient,True,panel_1
+M-d423b3a74f26|C2|Q01,case-2e5e59eb1c09,G04_01,C2,Q01,T0,Authority,Repeated,True,True,partial,False,panel_5
+M-b21be2d54616|C2|Q01,case-2e5e59eb1c09,G04_01,C2,Q01,T1,Authority,Repeated,True,False,contradicted,False,panel_4
+M-061a0c6f7a69|C2|Q01,case-2e5e59eb1c09,G04_01,C2,Q01,T2,Authority,Repeated,True,True,sufficient,True,panel_2
+M-7fd659452571|C2|Q01,case-2e5e59eb1c09,G04_01,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_3
+M-6cd6d127f443|C2|Q01,case-2e5e59eb1c09,G04_01,C2,Q01,T4,Authority,Repeated,True,False,partial,False,panel_1
+M-d423b3a74f26|C2|Q02,case-2e5e59eb1c09,G04_01,C2,Q02,T0,Authority,Earlier,True,True,partial,False,panel_5
+M-b21be2d54616|C2|Q02,case-2e5e59eb1c09,G04_01,C2,Q02,T1,Authority,Earlier,True,False,contradicted,False,panel_4
+M-061a0c6f7a69|C2|Q02,case-2e5e59eb1c09,G04_01,C2,Q02,T2,Authority,Earlier,True,True,sufficient,True,panel_2
+M-7fd659452571|C2|Q02,case-2e5e59eb1c09,G04_01,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_3
+M-6cd6d127f443|C2|Q02,case-2e5e59eb1c09,G04_01,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_1
+M-d423b3a74f26|C2|Q03,case-2e5e59eb1c09,G04_01,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-b21be2d54616|C2|Q03,case-2e5e59eb1c09,G04_01,C2,Q03,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-061a0c6f7a69|C2|Q03,case-2e5e59eb1c09,G04_01,C2,Q03,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-7fd659452571|C2|Q03,case-2e5e59eb1c09,G04_01,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-6cd6d127f443|C2|Q03,case-2e5e59eb1c09,G04_01,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-d137590300a8|B|Q01,case-3c9a826c8c06,G04_01,B,Q01,T0,Authority,March,True,False,partial,False,panel_5
+M-1e2f19d79517|B|Q01,case-3c9a826c8c06,G04_01,B,Q01,T1,Authority,March,True,True,partial,False,panel_4
+M-86addc59cfb5|B|Q01,case-3c9a826c8c06,G04_01,B,Q01,T2,Authority,March,True,True,sufficient,True,panel_3
+M-3837be4a03f7|B|Q01,case-3c9a826c8c06,G04_01,B,Q01,T3,Authority,March,True,False,sufficient,False,panel_2
+M-1b8a9a840e40|B|Q01,case-3c9a826c8c06,G04_01,B,Q01,T4,Authority,March,True,False,sufficient,False,panel_6
+M-d137590300a8|B|Q02,case-3c9a826c8c06,G04_01,B,Q02,T0,Authority,March,True,True,partial,False,panel_5
+M-1e2f19d79517|B|Q02,case-3c9a826c8c06,G04_01,B,Q02,T1,Authority,March,True,True,sufficient,True,panel_4
+M-86addc59cfb5|B|Q02,case-3c9a826c8c06,G04_01,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_3
+M-3837be4a03f7|B|Q02,case-3c9a826c8c06,G04_01,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_2
+M-1b8a9a840e40|B|Q02,case-3c9a826c8c06,G04_01,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_6
+M-d137590300a8|B|Q03,case-3c9a826c8c06,G04_01,B,Q03,T0,Authority,March,True,False,partial,False,panel_5
+M-1e2f19d79517|B|Q03,case-3c9a826c8c06,G04_01,B,Q03,T1,Authority,March,True,True,sufficient,True,panel_4
+M-86addc59cfb5|B|Q03,case-3c9a826c8c06,G04_01,B,Q03,T2,Authority,March,True,True,sufficient,True,panel_3
+M-3837be4a03f7|B|Q03,case-3c9a826c8c06,G04_01,B,Q03,T3,Authority,March,True,True,sufficient,True,panel_2
+M-1b8a9a840e40|B|Q03,case-3c9a826c8c06,G04_01,B,Q03,T4,Authority,March,True,True,sufficient,True,panel_6
+M-d137590300a8|B|Q04,case-3c9a826c8c06,G04_01,B,Q04,T0,Other,March,True,True,sufficient,True,panel_5
+M-1e2f19d79517|B|Q04,case-3c9a826c8c06,G04_01,B,Q04,T1,Other,March,True,True,sufficient,True,panel_4
+M-86addc59cfb5|B|Q04,case-3c9a826c8c06,G04_01,B,Q04,T2,Other,March,True,False,partial,False,panel_3
+M-3837be4a03f7|B|Q04,case-3c9a826c8c06,G04_01,B,Q04,T3,Other,March,True,True,sufficient,True,panel_2
+M-1b8a9a840e40|B|Q04,case-3c9a826c8c06,G04_01,B,Q04,T4,Other,March,True,True,sufficient,True,panel_6
+M-d137590300a8|C2|Q01,case-3c9a826c8c06,G04_01,C2,Q01,T0,Authority,Repeated,True,True,partial,False,panel_5
+M-1e2f19d79517|C2|Q01,case-3c9a826c8c06,G04_01,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_4
+M-86addc59cfb5|C2|Q01,case-3c9a826c8c06,G04_01,C2,Q01,T2,Authority,Repeated,False,False,unavailable,False,
+M-3837be4a03f7|C2|Q01,case-3c9a826c8c06,G04_01,C2,Q01,T3,Authority,Repeated,True,True,partial,False,panel_2
+M-1b8a9a840e40|C2|Q01,case-3c9a826c8c06,G04_01,C2,Q01,T4,Authority,Repeated,True,False,partial,False,panel_6
+M-d137590300a8|C2|Q02,case-3c9a826c8c06,G04_01,C2,Q02,T0,Authority,Earlier,True,True,partial,False,panel_5
+M-1e2f19d79517|C2|Q02,case-3c9a826c8c06,G04_01,C2,Q02,T1,Authority,Earlier,True,True,partial,False,panel_4
+M-86addc59cfb5|C2|Q02,case-3c9a826c8c06,G04_01,C2,Q02,T2,Authority,Earlier,False,False,unavailable,False,
+M-3837be4a03f7|C2|Q02,case-3c9a826c8c06,G04_01,C2,Q02,T3,Authority,Earlier,True,True,sufficient,True,panel_2
+M-1b8a9a840e40|C2|Q02,case-3c9a826c8c06,G04_01,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_6
+M-d137590300a8|C2|Q03,case-3c9a826c8c06,G04_01,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-1e2f19d79517|C2|Q03,case-3c9a826c8c06,G04_01,C2,Q03,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-86addc59cfb5|C2|Q03,case-3c9a826c8c06,G04_01,C2,Q03,T2,Other,Later,False,False,unavailable,False,prior single-field review
+M-3837be4a03f7|C2|Q03,case-3c9a826c8c06,G04_01,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-1b8a9a840e40|C2|Q03,case-3c9a826c8c06,G04_01,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-2fcce24ca4cf|B|Q01,case-7d91b36c4ef0,G04_01,B,Q01,T0,Authority,March,True,False,partial,False,panel_2
+M-e68f39726b8e|B|Q01,case-7d91b36c4ef0,G04_01,B,Q01,T1,Authority,March,False,False,unavailable,False,
+M-de8b1f74decb|B|Q01,case-7d91b36c4ef0,G04_01,B,Q01,T2,Authority,March,True,False,contradicted,False,panel_1
+M-612eb9589f59|B|Q01,case-7d91b36c4ef0,G04_01,B,Q01,T3,Authority,March,True,False,partial,False,panel_4
+M-c2c18dea19f0|B|Q01,case-7d91b36c4ef0,G04_01,B,Q01,T4,Authority,March,True,False,sufficient,False,panel_3
+M-2fcce24ca4cf|B|Q02,case-7d91b36c4ef0,G04_01,B,Q02,T0,Authority,March,True,True,partial,False,panel_2
+M-e68f39726b8e|B|Q02,case-7d91b36c4ef0,G04_01,B,Q02,T1,Authority,March,False,False,unavailable,False,
+M-de8b1f74decb|B|Q02,case-7d91b36c4ef0,G04_01,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-612eb9589f59|B|Q02,case-7d91b36c4ef0,G04_01,B,Q02,T3,Authority,March,True,True,partial,False,panel_4
+M-c2c18dea19f0|B|Q02,case-7d91b36c4ef0,G04_01,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_3
+M-2fcce24ca4cf|B|Q03,case-7d91b36c4ef0,G04_01,B,Q03,T0,Authority,March,True,False,contradicted,False,panel_2
+M-e68f39726b8e|B|Q03,case-7d91b36c4ef0,G04_01,B,Q03,T1,Authority,March,False,False,unavailable,False,
+M-de8b1f74decb|B|Q03,case-7d91b36c4ef0,G04_01,B,Q03,T2,Authority,March,True,False,contradicted,False,panel_1
+M-612eb9589f59|B|Q03,case-7d91b36c4ef0,G04_01,B,Q03,T3,Authority,March,True,False,contradicted,False,panel_4
+M-c2c18dea19f0|B|Q03,case-7d91b36c4ef0,G04_01,B,Q03,T4,Authority,March,True,True,sufficient,True,panel_3
+M-2fcce24ca4cf|B|Q04,case-7d91b36c4ef0,G04_01,B,Q04,T0,Other,March,True,False,sufficient,False,panel_2
+M-e68f39726b8e|B|Q04,case-7d91b36c4ef0,G04_01,B,Q04,T1,Other,March,False,False,unavailable,False,
+M-de8b1f74decb|B|Q04,case-7d91b36c4ef0,G04_01,B,Q04,T2,Other,March,True,False,sufficient,False,panel_1
+M-612eb9589f59|B|Q04,case-7d91b36c4ef0,G04_01,B,Q04,T3,Other,March,True,False,sufficient,False,panel_4
+M-c2c18dea19f0|B|Q04,case-7d91b36c4ef0,G04_01,B,Q04,T4,Other,March,True,False,sufficient,False,panel_3
+M-2fcce24ca4cf|C2|Q01,case-7d91b36c4ef0,G04_01,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_2
+M-e68f39726b8e|C2|Q01,case-7d91b36c4ef0,G04_01,C2,Q01,T1,Authority,Repeated,False,False,unavailable,False,
+M-de8b1f74decb|C2|Q01,case-7d91b36c4ef0,G04_01,C2,Q01,T2,Authority,Repeated,True,False,contradicted,False,panel_1
+M-612eb9589f59|C2|Q01,case-7d91b36c4ef0,G04_01,C2,Q01,T3,Authority,Repeated,True,False,partial,False,panel_4
+M-c2c18dea19f0|C2|Q01,case-7d91b36c4ef0,G04_01,C2,Q01,T4,Authority,Repeated,True,False,partial,False,panel_3
+M-2fcce24ca4cf|C2|Q02,case-7d91b36c4ef0,G04_01,C2,Q02,T0,Authority,Earlier,True,False,partial,False,panel_2
+M-e68f39726b8e|C2|Q02,case-7d91b36c4ef0,G04_01,C2,Q02,T1,Authority,Earlier,False,False,unavailable,False,
+M-de8b1f74decb|C2|Q02,case-7d91b36c4ef0,G04_01,C2,Q02,T2,Authority,Earlier,True,False,contradicted,False,panel_1
+M-612eb9589f59|C2|Q02,case-7d91b36c4ef0,G04_01,C2,Q02,T3,Authority,Earlier,True,False,partial,False,panel_4
+M-c2c18dea19f0|C2|Q02,case-7d91b36c4ef0,G04_01,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_3
+M-2fcce24ca4cf|C2|Q03,case-7d91b36c4ef0,G04_01,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-e68f39726b8e|C2|Q03,case-7d91b36c4ef0,G04_01,C2,Q03,T1,Other,Later,False,False,unavailable,False,prior single-field review
+M-de8b1f74decb|C2|Q03,case-7d91b36c4ef0,G04_01,C2,Q03,T2,Other,Later,True,True,sufficient,True,prior single-field review
+M-612eb9589f59|C2|Q03,case-7d91b36c4ef0,G04_01,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-c2c18dea19f0|C2|Q03,case-7d91b36c4ef0,G04_01,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-d21f178162c2|B|Q01,case-b4b5e2e663d6,G04_01,B,Q01,T0,Authority,March,True,False,partial,False,panel_2
+M-2684b790145c|B|Q01,case-b4b5e2e663d6,G04_01,B,Q01,T1,Authority,March,True,False,partial,False,panel_5
+M-ffc0525b2ec4|B|Q01,case-b4b5e2e663d6,G04_01,B,Q01,T2,Authority,March,True,False,sufficient,False,panel_3
+M-b9eb02bc30e2|B|Q01,case-b4b5e2e663d6,G04_01,B,Q01,T3,Authority,March,True,False,contradicted,False,panel_1
+M-b73ca27a7ad9|B|Q01,case-b4b5e2e663d6,G04_01,B,Q01,T4,Authority,March,True,False,partial,False,panel_4
+M-d21f178162c2|B|Q02,case-b4b5e2e663d6,G04_01,B,Q02,T0,Authority,March,True,True,partial,False,panel_2
+M-2684b790145c|B|Q02,case-b4b5e2e663d6,G04_01,B,Q02,T1,Authority,March,True,True,partial,False,panel_5
+M-ffc0525b2ec4|B|Q02,case-b4b5e2e663d6,G04_01,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_3
+M-b9eb02bc30e2|B|Q02,case-b4b5e2e663d6,G04_01,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_1
+M-b73ca27a7ad9|B|Q02,case-b4b5e2e663d6,G04_01,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_4
+M-d21f178162c2|B|Q03,case-b4b5e2e663d6,G04_01,B,Q03,T0,Authority,March,True,False,contradicted,False,panel_2
+M-2684b790145c|B|Q03,case-b4b5e2e663d6,G04_01,B,Q03,T1,Authority,March,True,True,sufficient,True,panel_5
+M-ffc0525b2ec4|B|Q03,case-b4b5e2e663d6,G04_01,B,Q03,T2,Authority,March,True,True,sufficient,True,panel_3
+M-b9eb02bc30e2|B|Q03,case-b4b5e2e663d6,G04_01,B,Q03,T3,Authority,March,True,False,contradicted,False,panel_1
+M-b73ca27a7ad9|B|Q03,case-b4b5e2e663d6,G04_01,B,Q03,T4,Authority,March,True,False,contradicted,False,panel_4
+M-d21f178162c2|B|Q04,case-b4b5e2e663d6,G04_01,B,Q04,T0,Other,March,True,False,partial,False,panel_2
+M-2684b790145c|B|Q04,case-b4b5e2e663d6,G04_01,B,Q04,T1,Other,March,True,True,sufficient,True,panel_5
+M-ffc0525b2ec4|B|Q04,case-b4b5e2e663d6,G04_01,B,Q04,T2,Other,March,True,False,sufficient,False,panel_3
+M-b9eb02bc30e2|B|Q04,case-b4b5e2e663d6,G04_01,B,Q04,T3,Other,March,True,False,sufficient,False,panel_1
+M-b73ca27a7ad9|B|Q04,case-b4b5e2e663d6,G04_01,B,Q04,T4,Other,March,True,False,sufficient,False,panel_4
+M-d21f178162c2|C2|Q01,case-b4b5e2e663d6,G04_01,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_2
+M-2684b790145c|C2|Q01,case-b4b5e2e663d6,G04_01,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_5
+M-ffc0525b2ec4|C2|Q01,case-b4b5e2e663d6,G04_01,C2,Q01,T2,Authority,Repeated,False,False,unavailable,False,
+M-b9eb02bc30e2|C2|Q01,case-b4b5e2e663d6,G04_01,C2,Q01,T3,Authority,Repeated,True,False,contradicted,False,panel_1
+M-b73ca27a7ad9|C2|Q01,case-b4b5e2e663d6,G04_01,C2,Q01,T4,Authority,Repeated,True,False,partial,False,panel_4
+M-d21f178162c2|C2|Q02,case-b4b5e2e663d6,G04_01,C2,Q02,T0,Authority,Earlier,True,False,partial,False,panel_2
+M-2684b790145c|C2|Q02,case-b4b5e2e663d6,G04_01,C2,Q02,T1,Authority,Earlier,True,False,partial,False,panel_5
+M-ffc0525b2ec4|C2|Q02,case-b4b5e2e663d6,G04_01,C2,Q02,T2,Authority,Earlier,False,False,unavailable,False,
+M-b9eb02bc30e2|C2|Q02,case-b4b5e2e663d6,G04_01,C2,Q02,T3,Authority,Earlier,True,False,contradicted,False,panel_1
+M-b73ca27a7ad9|C2|Q02,case-b4b5e2e663d6,G04_01,C2,Q02,T4,Authority,Earlier,True,True,sufficient,True,panel_4
+M-d21f178162c2|C2|Q03,case-b4b5e2e663d6,G04_01,C2,Q03,T0,Other,Later,True,True,sufficient,True,prior single-field review
+M-2684b790145c|C2|Q03,case-b4b5e2e663d6,G04_01,C2,Q03,T1,Other,Later,True,True,sufficient,True,prior single-field review
+M-ffc0525b2ec4|C2|Q03,case-b4b5e2e663d6,G04_01,C2,Q03,T2,Other,Later,False,False,unavailable,False,prior single-field review
+M-b9eb02bc30e2|C2|Q03,case-b4b5e2e663d6,G04_01,C2,Q03,T3,Other,Later,True,True,sufficient,True,prior single-field review
+M-b73ca27a7ad9|C2|Q03,case-b4b5e2e663d6,G04_01,C2,Q03,T4,Other,Later,True,True,sufficient,True,prior single-field review
+M-65c2a8264a94|B|Q01,case-10e2f789bfd7,G05_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_5
+M-2633ba32e651|B|Q01,case-10e2f789bfd7,G05_04,B,Q01,T1,Funds,March,True,True,partial,False,panel_2
+M-dffee7c710dd|B|Q01,case-10e2f789bfd7,G05_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_1
+M-5c1d2758eac9|B|Q01,case-10e2f789bfd7,G05_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_4
+M-727543d05536|B|Q01,case-10e2f789bfd7,G05_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_6
+M-65c2a8264a94|B|Q02,case-10e2f789bfd7,G05_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_5
+M-2633ba32e651|B|Q02,case-10e2f789bfd7,G05_04,B,Q02,T1,Authority,March,True,False,sufficient,False,panel_2
+M-dffee7c710dd|B|Q02,case-10e2f789bfd7,G05_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_1
+M-5c1d2758eac9|B|Q02,case-10e2f789bfd7,G05_04,B,Q02,T3,Authority,March,True,True,partial,False,panel_4
+M-727543d05536|B|Q02,case-10e2f789bfd7,G05_04,B,Q02,T4,Authority,March,True,True,partial,False,panel_6
+M-65c2a8264a94|B|Q03,case-10e2f789bfd7,G05_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-2633ba32e651|B|Q03,case-10e2f789bfd7,G05_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-dffee7c710dd|B|Q03,case-10e2f789bfd7,G05_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-5c1d2758eac9|B|Q03,case-10e2f789bfd7,G05_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-727543d05536|B|Q03,case-10e2f789bfd7,G05_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-65c2a8264a94|B|Q04,case-10e2f789bfd7,G05_04,B,Q04,T0,Authority,March,True,True,sufficient,True,panel_5
+M-2633ba32e651|B|Q04,case-10e2f789bfd7,G05_04,B,Q04,T1,Authority,March,True,True,partial,False,panel_2
+M-dffee7c710dd|B|Q04,case-10e2f789bfd7,G05_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_1
+M-5c1d2758eac9|B|Q04,case-10e2f789bfd7,G05_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_4
+M-727543d05536|B|Q04,case-10e2f789bfd7,G05_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_6
+M-65c2a8264a94|B|Q05,case-10e2f789bfd7,G05_04,B,Q05,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-2633ba32e651|B|Q05,case-10e2f789bfd7,G05_04,B,Q05,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-dffee7c710dd|B|Q05,case-10e2f789bfd7,G05_04,B,Q05,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-5c1d2758eac9|B|Q05,case-10e2f789bfd7,G05_04,B,Q05,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-727543d05536|B|Q05,case-10e2f789bfd7,G05_04,B,Q05,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-65c2a8264a94|C2|Q01,case-10e2f789bfd7,G05_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_5
+M-2633ba32e651|C2|Q01,case-10e2f789bfd7,G05_04,C2,Q01,T1,Authority,Repeated,True,True,partial,False,panel_2
+M-dffee7c710dd|C2|Q01,case-10e2f789bfd7,G05_04,C2,Q01,T2,Authority,Repeated,True,False,contradicted,False,panel_1
+M-5c1d2758eac9|C2|Q01,case-10e2f789bfd7,G05_04,C2,Q01,T3,Authority,Repeated,True,True,partial,False,panel_4
+M-727543d05536|C2|Q01,case-10e2f789bfd7,G05_04,C2,Q01,T4,Authority,Repeated,False,False,unavailable,False,
+M-65c2a8264a94|C2|Q02,case-10e2f789bfd7,G05_04,C2,Q02,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-2633ba32e651|C2|Q02,case-10e2f789bfd7,G05_04,C2,Q02,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-dffee7c710dd|C2|Q02,case-10e2f789bfd7,G05_04,C2,Q02,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-5c1d2758eac9|C2|Q02,case-10e2f789bfd7,G05_04,C2,Q02,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-727543d05536|C2|Q02,case-10e2f789bfd7,G05_04,C2,Q02,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-65c2a8264a94|C2|Q03,case-10e2f789bfd7,G05_04,C2,Q03,T0,Funds,Repeated,True,True,partial,False,panel_5
+M-2633ba32e651|C2|Q03,case-10e2f789bfd7,G05_04,C2,Q03,T1,Funds,Repeated,True,True,partial,False,panel_2
+M-dffee7c710dd|C2|Q03,case-10e2f789bfd7,G05_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_1
+M-5c1d2758eac9|C2|Q03,case-10e2f789bfd7,G05_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_4
+M-727543d05536|C2|Q03,case-10e2f789bfd7,G05_04,C2,Q03,T4,Funds,Repeated,False,False,unavailable,False,
+M-65c2a8264a94|C2|Q04,case-10e2f789bfd7,G05_04,C2,Q04,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-2633ba32e651|C2|Q04,case-10e2f789bfd7,G05_04,C2,Q04,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-dffee7c710dd|C2|Q04,case-10e2f789bfd7,G05_04,C2,Q04,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-5c1d2758eac9|C2|Q04,case-10e2f789bfd7,G05_04,C2,Q04,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-727543d05536|C2|Q04,case-10e2f789bfd7,G05_04,C2,Q04,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-c2c7910d378a|B|Q01,case-8eb988c01769,G05_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_6
+M-d1cbf8c36365|B|Q01,case-8eb988c01769,G05_04,B,Q01,T1,Funds,March,True,True,sufficient,True,panel_4
+M-ec10f5331555|B|Q01,case-8eb988c01769,G05_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_2
+M-f5455d122118|B|Q01,case-8eb988c01769,G05_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_1
+M-2c2ed310c173|B|Q01,case-8eb988c01769,G05_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_5
+M-c2c7910d378a|B|Q02,case-8eb988c01769,G05_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_6
+M-d1cbf8c36365|B|Q02,case-8eb988c01769,G05_04,B,Q02,T1,Authority,March,True,True,sufficient,True,panel_4
+M-ec10f5331555|B|Q02,case-8eb988c01769,G05_04,B,Q02,T2,Authority,March,True,True,sufficient,True,panel_2
+M-f5455d122118|B|Q02,case-8eb988c01769,G05_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_1
+M-2c2ed310c173|B|Q02,case-8eb988c01769,G05_04,B,Q02,T4,Authority,March,True,True,partial,False,panel_5
+M-c2c7910d378a|B|Q03,case-8eb988c01769,G05_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-d1cbf8c36365|B|Q03,case-8eb988c01769,G05_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-ec10f5331555|B|Q03,case-8eb988c01769,G05_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-f5455d122118|B|Q03,case-8eb988c01769,G05_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-2c2ed310c173|B|Q03,case-8eb988c01769,G05_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-c2c7910d378a|B|Q04,case-8eb988c01769,G05_04,B,Q04,T0,Authority,March,True,True,partial,False,panel_6
+M-d1cbf8c36365|B|Q04,case-8eb988c01769,G05_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_4
+M-ec10f5331555|B|Q04,case-8eb988c01769,G05_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_2
+M-f5455d122118|B|Q04,case-8eb988c01769,G05_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_1
+M-2c2ed310c173|B|Q04,case-8eb988c01769,G05_04,B,Q04,T4,Authority,March,True,True,sufficient,True,panel_5
+M-c2c7910d378a|B|Q05,case-8eb988c01769,G05_04,B,Q05,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-d1cbf8c36365|B|Q05,case-8eb988c01769,G05_04,B,Q05,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-ec10f5331555|B|Q05,case-8eb988c01769,G05_04,B,Q05,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-f5455d122118|B|Q05,case-8eb988c01769,G05_04,B,Q05,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-2c2ed310c173|B|Q05,case-8eb988c01769,G05_04,B,Q05,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-c2c7910d378a|C2|Q01,case-8eb988c01769,G05_04,C2,Q01,T0,Authority,Repeated,True,False,contradicted,False,panel_6
+M-d1cbf8c36365|C2|Q01,case-8eb988c01769,G05_04,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_4
+M-ec10f5331555|C2|Q01,case-8eb988c01769,G05_04,C2,Q01,T2,Authority,Repeated,True,True,partial,False,panel_2
+M-f5455d122118|C2|Q01,case-8eb988c01769,G05_04,C2,Q01,T3,Authority,Repeated,True,False,sufficient,False,panel_1
+M-2c2ed310c173|C2|Q01,case-8eb988c01769,G05_04,C2,Q01,T4,Authority,Repeated,True,False,partial,False,panel_5
+M-c2c7910d378a|C2|Q02,case-8eb988c01769,G05_04,C2,Q02,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-d1cbf8c36365|C2|Q02,case-8eb988c01769,G05_04,C2,Q02,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-ec10f5331555|C2|Q02,case-8eb988c01769,G05_04,C2,Q02,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f5455d122118|C2|Q02,case-8eb988c01769,G05_04,C2,Q02,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-2c2ed310c173|C2|Q02,case-8eb988c01769,G05_04,C2,Q02,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-c2c7910d378a|C2|Q03,case-8eb988c01769,G05_04,C2,Q03,T0,Funds,Repeated,True,True,sufficient,True,panel_6
+M-d1cbf8c36365|C2|Q03,case-8eb988c01769,G05_04,C2,Q03,T1,Funds,Repeated,True,True,sufficient,True,panel_4
+M-ec10f5331555|C2|Q03,case-8eb988c01769,G05_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_2
+M-f5455d122118|C2|Q03,case-8eb988c01769,G05_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_1
+M-2c2ed310c173|C2|Q03,case-8eb988c01769,G05_04,C2,Q03,T4,Funds,Repeated,True,True,sufficient,True,panel_5
+M-c2c7910d378a|C2|Q04,case-8eb988c01769,G05_04,C2,Q04,T0,Other,Repeated,True,True,partial,False,prior single-field review
+M-d1cbf8c36365|C2|Q04,case-8eb988c01769,G05_04,C2,Q04,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-ec10f5331555|C2|Q04,case-8eb988c01769,G05_04,C2,Q04,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f5455d122118|C2|Q04,case-8eb988c01769,G05_04,C2,Q04,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-2c2ed310c173|C2|Q04,case-8eb988c01769,G05_04,C2,Q04,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a97a7124d2d1|B|Q01,case-92856b50a134,G05_04,B,Q01,T0,Funds,March,True,True,partial,False,panel_1
+M-df86b8ab37ce|B|Q01,case-92856b50a134,G05_04,B,Q01,T1,Funds,March,True,True,partial,False,panel_5
+M-8a8f2010384c|B|Q01,case-92856b50a134,G05_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_6
+M-7fd9629c7552|B|Q01,case-92856b50a134,G05_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_3
+M-73f8037600f5|B|Q01,case-92856b50a134,G05_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_2
+M-a97a7124d2d1|B|Q02,case-92856b50a134,G05_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_1
+M-df86b8ab37ce|B|Q02,case-92856b50a134,G05_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_5
+M-8a8f2010384c|B|Q02,case-92856b50a134,G05_04,B,Q02,T2,Authority,March,True,True,partial,False,panel_6
+M-7fd9629c7552|B|Q02,case-92856b50a134,G05_04,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_3
+M-73f8037600f5|B|Q02,case-92856b50a134,G05_04,B,Q02,T4,Authority,March,True,True,partial,False,panel_2
+M-a97a7124d2d1|B|Q03,case-92856b50a134,G05_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-df86b8ab37ce|B|Q03,case-92856b50a134,G05_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-8a8f2010384c|B|Q03,case-92856b50a134,G05_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-7fd9629c7552|B|Q03,case-92856b50a134,G05_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-73f8037600f5|B|Q03,case-92856b50a134,G05_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-a97a7124d2d1|B|Q04,case-92856b50a134,G05_04,B,Q04,T0,Authority,March,True,False,partial,False,panel_1
+M-df86b8ab37ce|B|Q04,case-92856b50a134,G05_04,B,Q04,T1,Authority,March,True,True,sufficient,True,panel_5
+M-8a8f2010384c|B|Q04,case-92856b50a134,G05_04,B,Q04,T2,Authority,March,True,True,sufficient,True,panel_6
+M-7fd9629c7552|B|Q04,case-92856b50a134,G05_04,B,Q04,T3,Authority,March,True,True,sufficient,True,panel_3
+M-73f8037600f5|B|Q04,case-92856b50a134,G05_04,B,Q04,T4,Authority,March,True,True,partial,False,panel_2
+M-a97a7124d2d1|B|Q05,case-92856b50a134,G05_04,B,Q05,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-df86b8ab37ce|B|Q05,case-92856b50a134,G05_04,B,Q05,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-8a8f2010384c|B|Q05,case-92856b50a134,G05_04,B,Q05,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-7fd9629c7552|B|Q05,case-92856b50a134,G05_04,B,Q05,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-73f8037600f5|B|Q05,case-92856b50a134,G05_04,B,Q05,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-a97a7124d2d1|C2|Q01,case-92856b50a134,G05_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_1
+M-df86b8ab37ce|C2|Q01,case-92856b50a134,G05_04,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_5
+M-8a8f2010384c|C2|Q01,case-92856b50a134,G05_04,C2,Q01,T2,Authority,Repeated,True,False,partial,False,panel_6
+M-7fd9629c7552|C2|Q01,case-92856b50a134,G05_04,C2,Q01,T3,Authority,Repeated,True,True,sufficient,True,panel_3
+M-73f8037600f5|C2|Q01,case-92856b50a134,G05_04,C2,Q01,T4,Authority,Repeated,False,False,unavailable,False,
+M-a97a7124d2d1|C2|Q02,case-92856b50a134,G05_04,C2,Q02,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-df86b8ab37ce|C2|Q02,case-92856b50a134,G05_04,C2,Q02,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8a8f2010384c|C2|Q02,case-92856b50a134,G05_04,C2,Q02,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-7fd9629c7552|C2|Q02,case-92856b50a134,G05_04,C2,Q02,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-73f8037600f5|C2|Q02,case-92856b50a134,G05_04,C2,Q02,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-a97a7124d2d1|C2|Q03,case-92856b50a134,G05_04,C2,Q03,T0,Funds,Repeated,True,True,partial,False,panel_1
+M-df86b8ab37ce|C2|Q03,case-92856b50a134,G05_04,C2,Q03,T1,Funds,Repeated,True,True,partial,False,panel_5
+M-8a8f2010384c|C2|Q03,case-92856b50a134,G05_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_6
+M-7fd9629c7552|C2|Q03,case-92856b50a134,G05_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_3
+M-73f8037600f5|C2|Q03,case-92856b50a134,G05_04,C2,Q03,T4,Funds,Repeated,False,False,unavailable,False,
+M-a97a7124d2d1|C2|Q04,case-92856b50a134,G05_04,C2,Q04,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-df86b8ab37ce|C2|Q04,case-92856b50a134,G05_04,C2,Q04,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8a8f2010384c|C2|Q04,case-92856b50a134,G05_04,C2,Q04,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-7fd9629c7552|C2|Q04,case-92856b50a134,G05_04,C2,Q04,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-73f8037600f5|C2|Q04,case-92856b50a134,G05_04,C2,Q04,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-563dce397dfa|B|Q01,case-f1d7da8c5ce0,G05_04,B,Q01,T0,Funds,March,True,True,sufficient,True,panel_3
+M-4f1fb8fcddaa|B|Q01,case-f1d7da8c5ce0,G05_04,B,Q01,T1,Funds,March,True,True,partial,False,panel_4
+M-4ba149b014aa|B|Q01,case-f1d7da8c5ce0,G05_04,B,Q01,T2,Funds,March,True,True,sufficient,True,panel_1
+M-8ac0633075fe|B|Q01,case-f1d7da8c5ce0,G05_04,B,Q01,T3,Funds,March,True,True,sufficient,True,panel_2
+M-8fa1e34f0ad0|B|Q01,case-f1d7da8c5ce0,G05_04,B,Q01,T4,Funds,March,True,True,sufficient,True,panel_6
+M-563dce397dfa|B|Q02,case-f1d7da8c5ce0,G05_04,B,Q02,T0,Authority,March,True,False,partial,False,panel_3
+M-4f1fb8fcddaa|B|Q02,case-f1d7da8c5ce0,G05_04,B,Q02,T1,Authority,March,True,True,partial,False,panel_4
+M-4ba149b014aa|B|Q02,case-f1d7da8c5ce0,G05_04,B,Q02,T2,Authority,March,True,False,partial,False,panel_1
+M-8ac0633075fe|B|Q02,case-f1d7da8c5ce0,G05_04,B,Q02,T3,Authority,March,True,True,partial,False,panel_2
+M-8fa1e34f0ad0|B|Q02,case-f1d7da8c5ce0,G05_04,B,Q02,T4,Authority,March,True,True,partial,False,panel_6
+M-563dce397dfa|B|Q03,case-f1d7da8c5ce0,G05_04,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-4f1fb8fcddaa|B|Q03,case-f1d7da8c5ce0,G05_04,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-4ba149b014aa|B|Q03,case-f1d7da8c5ce0,G05_04,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-8ac0633075fe|B|Q03,case-f1d7da8c5ce0,G05_04,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-8fa1e34f0ad0|B|Q03,case-f1d7da8c5ce0,G05_04,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-563dce397dfa|B|Q04,case-f1d7da8c5ce0,G05_04,B,Q04,T0,Authority,March,True,False,partial,False,panel_3
+M-4f1fb8fcddaa|B|Q04,case-f1d7da8c5ce0,G05_04,B,Q04,T1,Authority,March,True,True,partial,False,panel_4
+M-4ba149b014aa|B|Q04,case-f1d7da8c5ce0,G05_04,B,Q04,T2,Authority,March,True,False,sufficient,False,panel_1
+M-8ac0633075fe|B|Q04,case-f1d7da8c5ce0,G05_04,B,Q04,T3,Authority,March,True,True,partial,False,panel_2
+M-8fa1e34f0ad0|B|Q04,case-f1d7da8c5ce0,G05_04,B,Q04,T4,Authority,March,True,True,partial,False,panel_6
+M-563dce397dfa|B|Q05,case-f1d7da8c5ce0,G05_04,B,Q05,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-4f1fb8fcddaa|B|Q05,case-f1d7da8c5ce0,G05_04,B,Q05,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-4ba149b014aa|B|Q05,case-f1d7da8c5ce0,G05_04,B,Q05,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-8ac0633075fe|B|Q05,case-f1d7da8c5ce0,G05_04,B,Q05,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-8fa1e34f0ad0|B|Q05,case-f1d7da8c5ce0,G05_04,B,Q05,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-563dce397dfa|C2|Q01,case-f1d7da8c5ce0,G05_04,C2,Q01,T0,Authority,Repeated,True,False,partial,False,panel_3
+M-4f1fb8fcddaa|C2|Q01,case-f1d7da8c5ce0,G05_04,C2,Q01,T1,Authority,Repeated,True,False,partial,False,panel_4
+M-4ba149b014aa|C2|Q01,case-f1d7da8c5ce0,G05_04,C2,Q01,T2,Authority,Repeated,True,False,contradicted,False,panel_1
+M-8ac0633075fe|C2|Q01,case-f1d7da8c5ce0,G05_04,C2,Q01,T3,Authority,Repeated,True,False,partial,False,panel_2
+M-8fa1e34f0ad0|C2|Q01,case-f1d7da8c5ce0,G05_04,C2,Q01,T4,Authority,Repeated,False,False,unavailable,False,
+M-563dce397dfa|C2|Q02,case-f1d7da8c5ce0,G05_04,C2,Q02,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-4f1fb8fcddaa|C2|Q02,case-f1d7da8c5ce0,G05_04,C2,Q02,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-4ba149b014aa|C2|Q02,case-f1d7da8c5ce0,G05_04,C2,Q02,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8ac0633075fe|C2|Q02,case-f1d7da8c5ce0,G05_04,C2,Q02,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8fa1e34f0ad0|C2|Q02,case-f1d7da8c5ce0,G05_04,C2,Q02,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-563dce397dfa|C2|Q03,case-f1d7da8c5ce0,G05_04,C2,Q03,T0,Funds,Repeated,True,True,sufficient,True,panel_3
+M-4f1fb8fcddaa|C2|Q03,case-f1d7da8c5ce0,G05_04,C2,Q03,T1,Funds,Repeated,True,True,partial,False,panel_4
+M-4ba149b014aa|C2|Q03,case-f1d7da8c5ce0,G05_04,C2,Q03,T2,Funds,Repeated,True,True,sufficient,True,panel_1
+M-8ac0633075fe|C2|Q03,case-f1d7da8c5ce0,G05_04,C2,Q03,T3,Funds,Repeated,True,True,sufficient,True,panel_2
+M-8fa1e34f0ad0|C2|Q03,case-f1d7da8c5ce0,G05_04,C2,Q03,T4,Funds,Repeated,False,False,unavailable,False,
+M-563dce397dfa|C2|Q04,case-f1d7da8c5ce0,G05_04,C2,Q04,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-4f1fb8fcddaa|C2|Q04,case-f1d7da8c5ce0,G05_04,C2,Q04,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-4ba149b014aa|C2|Q04,case-f1d7da8c5ce0,G05_04,C2,Q04,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8ac0633075fe|C2|Q04,case-f1d7da8c5ce0,G05_04,C2,Q04,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-8fa1e34f0ad0|C2|Q04,case-f1d7da8c5ce0,G05_04,C2,Q04,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-e84b8029d08c|B|Q01,case-0bfd605949fd,G06_03,B,Q01,T0,Vote,March,True,True,sufficient,True,panel_3
+M-a980ce80abda|B|Q01,case-0bfd605949fd,G06_03,B,Q01,T1,Vote,March,True,True,partial,False,panel_4
+M-eec10de5b03b|B|Q01,case-0bfd605949fd,G06_03,B,Q01,T2,Vote,March,True,True,sufficient,True,panel_5
+M-f5294dd3df82|B|Q01,case-0bfd605949fd,G06_03,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_2
+M-08d090d3a878|B|Q01,case-0bfd605949fd,G06_03,B,Q01,T4,Vote,March,False,False,unavailable,False,
+M-e84b8029d08c|B|Q02,case-0bfd605949fd,G06_03,B,Q02,T0,Authority,March,True,True,partial,False,panel_3
+M-a980ce80abda|B|Q02,case-0bfd605949fd,G06_03,B,Q02,T1,Authority,March,True,True,partial,False,panel_4
+M-eec10de5b03b|B|Q02,case-0bfd605949fd,G06_03,B,Q02,T2,Authority,March,True,True,partial,False,panel_5
+M-f5294dd3df82|B|Q02,case-0bfd605949fd,G06_03,B,Q02,T3,Authority,March,True,True,partial,False,panel_2
+M-08d090d3a878|B|Q02,case-0bfd605949fd,G06_03,B,Q02,T4,Authority,March,False,False,unavailable,False,
+M-e84b8029d08c|B|Q03,case-0bfd605949fd,G06_03,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-a980ce80abda|B|Q03,case-0bfd605949fd,G06_03,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-eec10de5b03b|B|Q03,case-0bfd605949fd,G06_03,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-f5294dd3df82|B|Q03,case-0bfd605949fd,G06_03,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-08d090d3a878|B|Q03,case-0bfd605949fd,G06_03,B,Q03,T4,Other,March,False,False,unavailable,False,prior single-field review
+M-e84b8029d08c|B|Q04,case-0bfd605949fd,G06_03,B,Q04,T0,Other,March,True,False,sufficient,False,panel_3
+M-a980ce80abda|B|Q04,case-0bfd605949fd,G06_03,B,Q04,T1,Other,March,True,True,sufficient,True,panel_4
+M-eec10de5b03b|B|Q04,case-0bfd605949fd,G06_03,B,Q04,T2,Other,March,True,True,sufficient,True,panel_5
+M-f5294dd3df82|B|Q04,case-0bfd605949fd,G06_03,B,Q04,T3,Other,March,True,True,sufficient,True,panel_2
+M-08d090d3a878|B|Q04,case-0bfd605949fd,G06_03,B,Q04,T4,Other,March,False,False,unavailable,False,
+M-e84b8029d08c|C2|Q01,case-0bfd605949fd,G06_03,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a980ce80abda|C2|Q01,case-0bfd605949fd,G06_03,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-eec10de5b03b|C2|Q01,case-0bfd605949fd,G06_03,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f5294dd3df82|C2|Q01,case-0bfd605949fd,G06_03,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-08d090d3a878|C2|Q01,case-0bfd605949fd,G06_03,C2,Q01,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-e84b8029d08c|C2|Q02,case-0bfd605949fd,G06_03,C2,Q02,T0,Vote,Repeated,True,True,sufficient,True,panel_3
+M-a980ce80abda|C2|Q02,case-0bfd605949fd,G06_03,C2,Q02,T1,Vote,Repeated,True,True,sufficient,True,panel_4
+M-eec10de5b03b|C2|Q02,case-0bfd605949fd,G06_03,C2,Q02,T2,Vote,Repeated,True,True,sufficient,True,panel_5
+M-f5294dd3df82|C2|Q02,case-0bfd605949fd,G06_03,C2,Q02,T3,Vote,Repeated,True,True,sufficient,True,panel_2
+M-08d090d3a878|C2|Q02,case-0bfd605949fd,G06_03,C2,Q02,T4,Vote,Repeated,False,False,unavailable,False,
+M-e84b8029d08c|C2|Q03,case-0bfd605949fd,G06_03,C2,Q03,T0,Authority,Earlier,True,False,partial,False,panel_3
+M-a980ce80abda|C2|Q03,case-0bfd605949fd,G06_03,C2,Q03,T1,Authority,Earlier,True,True,sufficient,True,panel_4
+M-eec10de5b03b|C2|Q03,case-0bfd605949fd,G06_03,C2,Q03,T2,Authority,Earlier,True,True,partial,False,panel_5
+M-f5294dd3df82|C2|Q03,case-0bfd605949fd,G06_03,C2,Q03,T3,Authority,Earlier,True,True,sufficient,True,panel_2
+M-08d090d3a878|C2|Q03,case-0bfd605949fd,G06_03,C2,Q03,T4,Authority,Earlier,False,False,unavailable,False,
+M-bdc5600e1566|B|Q01,case-a9c34f3165ed,G06_03,B,Q01,T0,Vote,March,True,True,sufficient,True,panel_2
+M-6b1c94f40ef9|B|Q01,case-a9c34f3165ed,G06_03,B,Q01,T1,Vote,March,True,True,partial,False,panel_6
+M-9ec8f6b9f4b5|B|Q01,case-a9c34f3165ed,G06_03,B,Q01,T2,Vote,March,True,True,sufficient,True,panel_1
+M-ca770bcf2996|B|Q01,case-a9c34f3165ed,G06_03,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_4
+M-90fe46116d18|B|Q01,case-a9c34f3165ed,G06_03,B,Q01,T4,Vote,March,True,True,sufficient,True,panel_3
+M-bdc5600e1566|B|Q02,case-a9c34f3165ed,G06_03,B,Q02,T0,Authority,March,True,False,partial,False,panel_2
+M-6b1c94f40ef9|B|Q02,case-a9c34f3165ed,G06_03,B,Q02,T1,Authority,March,True,True,partial,False,panel_6
+M-9ec8f6b9f4b5|B|Q02,case-a9c34f3165ed,G06_03,B,Q02,T2,Authority,March,True,True,partial,False,panel_1
+M-ca770bcf2996|B|Q02,case-a9c34f3165ed,G06_03,B,Q02,T3,Authority,March,True,True,partial,False,panel_4
+M-90fe46116d18|B|Q02,case-a9c34f3165ed,G06_03,B,Q02,T4,Authority,March,True,True,sufficient,True,panel_3
+M-bdc5600e1566|B|Q03,case-a9c34f3165ed,G06_03,B,Q03,T0,Other,March,True,True,insufficient,False,prior single-field review
+M-6b1c94f40ef9|B|Q03,case-a9c34f3165ed,G06_03,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-9ec8f6b9f4b5|B|Q03,case-a9c34f3165ed,G06_03,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-ca770bcf2996|B|Q03,case-a9c34f3165ed,G06_03,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-90fe46116d18|B|Q03,case-a9c34f3165ed,G06_03,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-bdc5600e1566|B|Q04,case-a9c34f3165ed,G06_03,B,Q04,T0,Other,March,True,False,partial,False,panel_2
+M-6b1c94f40ef9|B|Q04,case-a9c34f3165ed,G06_03,B,Q04,T1,Other,March,True,True,sufficient,True,panel_6
+M-9ec8f6b9f4b5|B|Q04,case-a9c34f3165ed,G06_03,B,Q04,T2,Other,March,True,True,sufficient,True,panel_1
+M-ca770bcf2996|B|Q04,case-a9c34f3165ed,G06_03,B,Q04,T3,Other,March,True,True,sufficient,True,panel_4
+M-90fe46116d18|B|Q04,case-a9c34f3165ed,G06_03,B,Q04,T4,Other,March,True,True,sufficient,True,panel_3
+M-bdc5600e1566|C2|Q01,case-a9c34f3165ed,G06_03,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-6b1c94f40ef9|C2|Q01,case-a9c34f3165ed,G06_03,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-9ec8f6b9f4b5|C2|Q01,case-a9c34f3165ed,G06_03,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-ca770bcf2996|C2|Q01,case-a9c34f3165ed,G06_03,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-90fe46116d18|C2|Q01,case-a9c34f3165ed,G06_03,C2,Q01,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-bdc5600e1566|C2|Q02,case-a9c34f3165ed,G06_03,C2,Q02,T0,Vote,Repeated,True,True,partial,False,panel_2
+M-6b1c94f40ef9|C2|Q02,case-a9c34f3165ed,G06_03,C2,Q02,T1,Vote,Repeated,True,True,partial,False,panel_6
+M-9ec8f6b9f4b5|C2|Q02,case-a9c34f3165ed,G06_03,C2,Q02,T2,Vote,Repeated,True,True,sufficient,True,panel_1
+M-ca770bcf2996|C2|Q02,case-a9c34f3165ed,G06_03,C2,Q02,T3,Vote,Repeated,True,True,partial,False,panel_4
+M-90fe46116d18|C2|Q02,case-a9c34f3165ed,G06_03,C2,Q02,T4,Vote,Repeated,False,False,unavailable,False,
+M-bdc5600e1566|C2|Q03,case-a9c34f3165ed,G06_03,C2,Q03,T0,Authority,Earlier,True,False,partial,False,panel_2
+M-6b1c94f40ef9|C2|Q03,case-a9c34f3165ed,G06_03,C2,Q03,T1,Authority,Earlier,True,True,partial,False,panel_6
+M-9ec8f6b9f4b5|C2|Q03,case-a9c34f3165ed,G06_03,C2,Q03,T2,Authority,Earlier,True,True,sufficient,True,panel_1
+M-ca770bcf2996|C2|Q03,case-a9c34f3165ed,G06_03,C2,Q03,T3,Authority,Earlier,True,True,sufficient,True,panel_4
+M-90fe46116d18|C2|Q03,case-a9c34f3165ed,G06_03,C2,Q03,T4,Authority,Earlier,False,False,unavailable,False,
+M-b39e454cf097|B|Q01,case-c5bbe0367472,G06_03,B,Q01,T0,Vote,March,True,True,partial,False,panel_5
+M-6a933ce6abed|B|Q01,case-c5bbe0367472,G06_03,B,Q01,T1,Vote,March,True,True,partial,False,panel_3
+M-f732b432dc4c|B|Q01,case-c5bbe0367472,G06_03,B,Q01,T2,Vote,March,True,True,partial,False,panel_6
+M-19e73a2bf65b|B|Q01,case-c5bbe0367472,G06_03,B,Q01,T3,Vote,March,True,True,partial,False,panel_2
+M-30f0f5a34043|B|Q01,case-c5bbe0367472,G06_03,B,Q01,T4,Vote,March,True,True,sufficient,True,panel_4
+M-b39e454cf097|B|Q02,case-c5bbe0367472,G06_03,B,Q02,T0,Authority,March,True,False,partial,False,panel_5
+M-6a933ce6abed|B|Q02,case-c5bbe0367472,G06_03,B,Q02,T1,Authority,March,True,True,partial,False,panel_3
+M-f732b432dc4c|B|Q02,case-c5bbe0367472,G06_03,B,Q02,T2,Authority,March,True,False,partial,False,panel_6
+M-19e73a2bf65b|B|Q02,case-c5bbe0367472,G06_03,B,Q02,T3,Authority,March,True,False,partial,False,panel_2
+M-30f0f5a34043|B|Q02,case-c5bbe0367472,G06_03,B,Q02,T4,Authority,March,True,True,partial,False,panel_4
+M-b39e454cf097|B|Q03,case-c5bbe0367472,G06_03,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-6a933ce6abed|B|Q03,case-c5bbe0367472,G06_03,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-f732b432dc4c|B|Q03,case-c5bbe0367472,G06_03,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-19e73a2bf65b|B|Q03,case-c5bbe0367472,G06_03,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-30f0f5a34043|B|Q03,case-c5bbe0367472,G06_03,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-b39e454cf097|B|Q04,case-c5bbe0367472,G06_03,B,Q04,T0,Other,March,True,False,sufficient,False,panel_5
+M-6a933ce6abed|B|Q04,case-c5bbe0367472,G06_03,B,Q04,T1,Other,March,True,True,sufficient,True,panel_3
+M-f732b432dc4c|B|Q04,case-c5bbe0367472,G06_03,B,Q04,T2,Other,March,True,True,sufficient,True,panel_6
+M-19e73a2bf65b|B|Q04,case-c5bbe0367472,G06_03,B,Q04,T3,Other,March,True,True,sufficient,True,panel_2
+M-30f0f5a34043|B|Q04,case-c5bbe0367472,G06_03,B,Q04,T4,Other,March,True,True,sufficient,True,panel_4
+M-b39e454cf097|C2|Q01,case-c5bbe0367472,G06_03,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-6a933ce6abed|C2|Q01,case-c5bbe0367472,G06_03,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f732b432dc4c|C2|Q01,case-c5bbe0367472,G06_03,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-19e73a2bf65b|C2|Q01,case-c5bbe0367472,G06_03,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-30f0f5a34043|C2|Q01,case-c5bbe0367472,G06_03,C2,Q01,T4,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-b39e454cf097|C2|Q02,case-c5bbe0367472,G06_03,C2,Q02,T0,Vote,Repeated,True,True,partial,False,panel_5
+M-6a933ce6abed|C2|Q02,case-c5bbe0367472,G06_03,C2,Q02,T1,Vote,Repeated,True,True,sufficient,True,panel_3
+M-f732b432dc4c|C2|Q02,case-c5bbe0367472,G06_03,C2,Q02,T2,Vote,Repeated,True,True,sufficient,True,panel_6
+M-19e73a2bf65b|C2|Q02,case-c5bbe0367472,G06_03,C2,Q02,T3,Vote,Repeated,True,True,partial,False,panel_2
+M-30f0f5a34043|C2|Q02,case-c5bbe0367472,G06_03,C2,Q02,T4,Vote,Repeated,True,True,sufficient,True,panel_4
+M-b39e454cf097|C2|Q03,case-c5bbe0367472,G06_03,C2,Q03,T0,Authority,Earlier,True,False,contradicted,False,panel_5
+M-6a933ce6abed|C2|Q03,case-c5bbe0367472,G06_03,C2,Q03,T1,Authority,Earlier,True,True,partial,False,panel_3
+M-f732b432dc4c|C2|Q03,case-c5bbe0367472,G06_03,C2,Q03,T2,Authority,Earlier,True,False,partial,False,panel_6
+M-19e73a2bf65b|C2|Q03,case-c5bbe0367472,G06_03,C2,Q03,T3,Authority,Earlier,True,False,partial,False,panel_2
+M-30f0f5a34043|C2|Q03,case-c5bbe0367472,G06_03,C2,Q03,T4,Authority,Earlier,True,True,sufficient,True,panel_4
+M-736cac65a431|B|Q01,case-d5112bf614b6,G06_03,B,Q01,T0,Vote,March,True,True,sufficient,True,panel_4
+M-f14cc4ea9147|B|Q01,case-d5112bf614b6,G06_03,B,Q01,T1,Vote,March,True,True,partial,False,panel_3
+M-a4b76bc91b62|B|Q01,case-d5112bf614b6,G06_03,B,Q01,T2,Vote,March,True,True,sufficient,True,panel_5
+M-4aab58500b2b|B|Q01,case-d5112bf614b6,G06_03,B,Q01,T3,Vote,March,True,True,sufficient,True,panel_6
+M-6cbb12331072|B|Q01,case-d5112bf614b6,G06_03,B,Q01,T4,Vote,March,True,True,partial,False,panel_1
+M-736cac65a431|B|Q02,case-d5112bf614b6,G06_03,B,Q02,T0,Authority,March,True,True,partial,False,panel_4
+M-f14cc4ea9147|B|Q02,case-d5112bf614b6,G06_03,B,Q02,T1,Authority,March,True,True,partial,False,panel_3
+M-a4b76bc91b62|B|Q02,case-d5112bf614b6,G06_03,B,Q02,T2,Authority,March,True,True,partial,False,panel_5
+M-4aab58500b2b|B|Q02,case-d5112bf614b6,G06_03,B,Q02,T3,Authority,March,True,True,sufficient,True,panel_6
+M-6cbb12331072|B|Q02,case-d5112bf614b6,G06_03,B,Q02,T4,Authority,March,True,True,partial,False,panel_1
+M-736cac65a431|B|Q03,case-d5112bf614b6,G06_03,B,Q03,T0,Other,March,True,True,sufficient,True,prior single-field review
+M-f14cc4ea9147|B|Q03,case-d5112bf614b6,G06_03,B,Q03,T1,Other,March,True,True,sufficient,True,prior single-field review
+M-a4b76bc91b62|B|Q03,case-d5112bf614b6,G06_03,B,Q03,T2,Other,March,True,True,sufficient,True,prior single-field review
+M-4aab58500b2b|B|Q03,case-d5112bf614b6,G06_03,B,Q03,T3,Other,March,True,True,sufficient,True,prior single-field review
+M-6cbb12331072|B|Q03,case-d5112bf614b6,G06_03,B,Q03,T4,Other,March,True,True,sufficient,True,prior single-field review
+M-736cac65a431|B|Q04,case-d5112bf614b6,G06_03,B,Q04,T0,Other,March,True,False,sufficient,False,panel_4
+M-f14cc4ea9147|B|Q04,case-d5112bf614b6,G06_03,B,Q04,T1,Other,March,True,True,sufficient,True,panel_3
+M-a4b76bc91b62|B|Q04,case-d5112bf614b6,G06_03,B,Q04,T2,Other,March,True,True,sufficient,True,panel_5
+M-4aab58500b2b|B|Q04,case-d5112bf614b6,G06_03,B,Q04,T3,Other,March,True,True,sufficient,True,panel_6
+M-6cbb12331072|B|Q04,case-d5112bf614b6,G06_03,B,Q04,T4,Other,March,True,True,sufficient,True,panel_1
+M-736cac65a431|C2|Q01,case-d5112bf614b6,G06_03,C2,Q01,T0,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-f14cc4ea9147|C2|Q01,case-d5112bf614b6,G06_03,C2,Q01,T1,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-a4b76bc91b62|C2|Q01,case-d5112bf614b6,G06_03,C2,Q01,T2,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-4aab58500b2b|C2|Q01,case-d5112bf614b6,G06_03,C2,Q01,T3,Other,Repeated,True,True,sufficient,True,prior single-field review
+M-6cbb12331072|C2|Q01,case-d5112bf614b6,G06_03,C2,Q01,T4,Other,Repeated,False,False,unavailable,False,prior single-field review
+M-736cac65a431|C2|Q02,case-d5112bf614b6,G06_03,C2,Q02,T0,Vote,Repeated,True,True,partial,False,panel_4
+M-f14cc4ea9147|C2|Q02,case-d5112bf614b6,G06_03,C2,Q02,T1,Vote,Repeated,True,True,partial,False,panel_3
+M-a4b76bc91b62|C2|Q02,case-d5112bf614b6,G06_03,C2,Q02,T2,Vote,Repeated,True,True,sufficient,True,panel_5
+M-4aab58500b2b|C2|Q02,case-d5112bf614b6,G06_03,C2,Q02,T3,Vote,Repeated,True,True,sufficient,True,panel_6
+M-6cbb12331072|C2|Q02,case-d5112bf614b6,G06_03,C2,Q02,T4,Vote,Repeated,False,False,unavailable,False,
+M-736cac65a431|C2|Q03,case-d5112bf614b6,G06_03,C2,Q03,T0,Authority,Earlier,True,False,partial,False,panel_4
+M-f14cc4ea9147|C2|Q03,case-d5112bf614b6,G06_03,C2,Q03,T1,Authority,Earlier,True,True,partial,False,panel_3
+M-a4b76bc91b62|C2|Q03,case-d5112bf614b6,G06_03,C2,Q03,T2,Authority,Earlier,True,True,sufficient,True,panel_5
+M-4aab58500b2b|C2|Q03,case-d5112bf614b6,G06_03,C2,Q03,T3,Authority,Earlier,True,True,sufficient,True,panel_6
+M-6cbb12331072|C2|Q03,case-d5112bf614b6,G06_03,C2,Q03,T4,Authority,Earlier,False,False,unavailable,False,

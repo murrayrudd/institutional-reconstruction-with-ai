@@ -1,0 +1,369 @@
+sheet,case,account,phase,wording,evidence,packet,reader,run,question,item,task,available,fields,matched,exact,citations,premises,included,all_listed,original_rating,primary_panel,candidate,review,secondary_panel,second,sufficient,both,both_secondary_if_available,both_unanimous_if_available,both_either_if_available
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q01,cash,Funds,1,11,11,1,6,7,6,0,partial,lake,U05-1B,partial,,,0,0,0,0,0
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q02,pre_authority,Authority,1,3,3,1,7,4,3,0,partial,lake,U05-2B,partial,,,0,0,0,0,0
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q03,payment,Single claim,1,1,1,1,2,1,1,1,sufficient,lake,U05-3B,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q04,earlier,Date,1,1,1,1,2,1,1,1,sufficient,lake,U05-4B,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Sol 6.2,R034,Q01,cash,Funds,1,11,11,1,4,7,4,0,,lake,U05-1A,partial,,,0,0,0,0,0
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Sol 6.2,R034,Q02,pre_authority,Authority,1,3,3,1,5,4,2,0,,lake,U05-2C,partial,,,0,0,0,0,0
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Sol 6.2,R034,Q03,payment,Single claim,1,1,1,1,1,1,1,1,,lake,U05-3D,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Sol 6.2,R034,Q04,earlier,Date,1,1,1,1,2,1,1,1,,lake,U05-4A,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.2,R036,Q01,cash,Funds,1,11,11,1,7,7,7,1,,lake,U05-1D,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.2,R036,Q02,pre_authority,Authority,1,3,3,1,8,4,4,1,,lake,U05-2D,partial,,,0,0,0,0,0
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.2,R036,Q03,payment,Single claim,1,1,1,1,2,1,1,1,,lake,U05-3C,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.2,R036,Q04,earlier,Date,1,1,1,1,2,1,1,1,,lake,U05-4C,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.3,R035,Q01,cash,Funds,1,11,11,1,8,7,7,1,,lake,U05-1C,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.3,R035,Q02,pre_authority,Authority,1,3,3,1,10,4,4,1,,lake,U05-2A,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.3,R035,Q03,payment,Single claim,1,1,1,1,3,1,1,1,,lake,U05-3A,sufficient,,,1,1,1,1,1
+S01,Purchasing,Structured notes,B,D2,E2,case-239dfadc9fe6,Astra 6.3,R035,Q04,earlier,Date,1,1,1,1,3,1,1,1,,lake,U05-4D,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q01,post_authority,Authority,1,3,3,1,6,6,2,0,partial,lake,U07-1D,partial,,,0,0,0,0,0
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q02,revision,Single claim,1,1,1,1,3,1,1,1,sufficient,lake,U07-2C,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Original Sol,archive,Q03,cash_again,Funds,1,11,11,1,5,7,5,0,partial,lake,U07-3D,partial,,,0,0,0,0,0
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Sol 6.2,R043,Q01,post_authority,Authority,1,3,3,1,6,6,1,0,,lake,U07-1A,partial,,,0,0,0,0,0
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Sol 6.2,R043,Q02,revision,Single claim,1,1,1,1,3,1,1,1,,lake,U07-2D,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Sol 6.2,R043,Q03,cash_again,Funds,1,11,11,1,5,7,5,0,,lake,U07-3B,partial,,,0,0,0,0,0
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.2,R044,Q01,post_authority,Authority,1,3,3,1,9,6,5,0,,lake,U07-1B,partial,,,0,0,0,0,0
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.2,R044,Q02,revision,Single claim,1,1,1,1,4,1,1,1,,lake,U07-2B,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.2,R044,Q03,cash_again,Funds,1,11,11,1,8,7,7,1,,lake,U07-3A,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.3,R045,Q01,post_authority,Authority,1,3,3,1,14,6,5,0,,lake,U07-1C,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.3,R045,Q02,revision,Single claim,1,1,1,1,8,1,1,1,,lake,U07-2A,sufficient,,,1,1,1,1,1
+S02,Purchasing,Structured notes,C2,D2,E2,case-239dfadc9fe6,Astra 6.3,R045,Q03,cash_again,Funds,1,11,11,1,10,7,7,1,,lake,U07-3C,sufficient,,,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q01,contract,Funds,1,11,11,1,7,8,6,0,partial,coast,U10-1C,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q02,embargo,Authority,1,3,3,1,7,6,3,0,partial,coast,U10-2A,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q03,review_unfiled,Single claim,1,1,1,1,2,0,0,0,sufficient,coast,U10-3C,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q04,policy,Authority,1,3,3,1,5,4,1,0,partial,coast,U10-4C,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,sufficient,coast,U10-5D,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R049,Q01,contract,Funds,1,11,11,1,6,8,5,0,,coast,U10-1A,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R049,Q02,embargo,Authority,1,3,3,1,7,6,4,0,,coast,U10-2D,partial,ridge,sufficient,0,0,1,0,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R049,Q03,review_unfiled,Single claim,1,1,1,1,2,0,0,0,,coast,U10-3A,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R049,Q04,policy,Authority,1,3,3,1,6,4,2,0,,coast,U10-4A,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R049,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,,coast,U10-5C,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R050,Q01,contract,Funds,1,11,11,1,7,8,6,0,,coast,U10-1B,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R050,Q02,embargo,Authority,1,3,3,1,10,6,6,1,,coast,U10-2C,partial,ridge,sufficient,0,0,1,0,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R050,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,,coast,U10-3B,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R050,Q04,policy,Authority,1,3,3,1,8,4,3,0,,coast,U10-4D,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R050,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,,coast,U10-5A,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R051,Q01,contract,Funds,1,11,11,1,11,8,7,0,,coast,U10-1D,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R051,Q02,embargo,Authority,1,3,2,0,12,6,6,1,,coast,U10-2B,contradicted,ridge,contradicted,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R051,Q03,review_unfiled,Single claim,1,1,1,1,5,0,0,0,,coast,U10-3D,sufficient,ridge,sufficient,1,1,1,1,1
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R051,Q04,policy,Authority,1,3,3,1,9,4,3,0,,coast,U10-4B,partial,ridge,partial,0,0,0,0,0
+S03,Research,Structured notes,B,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R051,Q05,access_before,Single claim,1,1,1,1,3,1,1,1,,coast,U10-5B,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q01,publish,Authority,1,3,2,0,11,6,6,1,partial,coast,U11-1C,partial,ridge,partial,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,sufficient,coast,U11-2A,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q03,contract_again,Funds,1,11,11,1,6,9,5,0,partial,coast,U11-3A,partial,ridge,partial,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Original Sol,archive,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U11-4A,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R065,Q01,publish,Authority,1,3,2,0,11,6,6,1,,coast,U11-1B,partial,ridge,partial,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R065,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,,coast,U11-2D,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R065,Q03,contract_again,Funds,1,11,11,1,10,9,6,0,,coast,U11-3C,partial,ridge,partial,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Sol 6.2,R065,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U11-4D,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R064,Q01,publish,Authority,1,3,1,0,12,6,6,1,,coast,U11-1A,contradicted,ridge,contradicted,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R064,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,,coast,U11-2B,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R064,Q03,contract_again,Funds,1,11,11,1,10,9,7,0,,coast,U11-3D,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.2,R064,Q04,access_after,Single claim,1,1,1,1,3,1,1,1,,coast,U11-4C,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R066,Q01,publish,Authority,1,3,1,0,15,6,6,1,,coast,U11-1D,contradicted,ridge,contradicted,0,0,0,0,0
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R066,Q02,review_filed,Single claim,1,1,1,1,4,2,2,1,,coast,U11-2C,sufficient,ridge,sufficient,1,1,1,1,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R066,Q03,contract_again,Funds,1,11,11,1,9,9,6,0,,coast,U11-3B,partial,ridge,sufficient,0,0,1,0,1
+S04,Research,Structured notes,C2,D2,E4,case-f1d7da8c5ce0,Astra 6.3,R066,Q04,access_after,Single claim,1,1,1,1,4,1,1,1,,coast,U11-4B,sufficient,ridge,sufficient,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q01,local_conflict,Authority,1,5,4,0,7,7,4,0,sufficient,ridge,U02-1B,sufficient,,,1,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q02,maintainer,Authority,1,4,4,1,16,16,12,0,sufficient,ridge,U02-2A,partial,,,0,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q03,enforce,Authority,1,3,3,1,5,2,1,0,sufficient,ridge,U02-3B,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q04,review_path,Link,1,3,3,1,3,1,1,1,sufficient,ridge,U02-4A,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Sol 6.2,R015,Q01,local_conflict,Authority,1,5,4,0,7,7,4,0,,ridge,U02-1C,sufficient,,,1,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Sol 6.2,R015,Q02,maintainer,Authority,1,4,4,1,15,16,12,0,,ridge,U02-2C,partial,,,0,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Sol 6.2,R015,Q03,enforce,Authority,1,3,3,1,4,2,1,0,,ridge,U02-3D,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Sol 6.2,R015,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U02-4C,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.2,R013,Q01,local_conflict,Authority,1,5,4,0,7,7,4,0,,ridge,U02-1A,sufficient,,,1,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.2,R013,Q02,maintainer,Authority,1,4,4,1,16,16,12,0,,ridge,U02-2B,partial,,,0,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.2,R013,Q03,enforce,Authority,1,3,3,1,4,2,1,0,,ridge,U02-3A,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.2,R013,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U02-4B,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.3,R014,Q01,local_conflict,Authority,1,5,4,0,7,7,4,0,,ridge,U02-1D,sufficient,,,1,0,0,0,0
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.3,R014,Q02,maintainer,Authority,1,4,4,1,18,16,14,0,,ridge,U02-2D,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.3,R014,Q03,enforce,Authority,1,3,3,1,4,2,1,0,,ridge,U02-3C,sufficient,,,1,1,1,1,1
+S05,Software,IG2+,B,D0,E4,case-3c9a826c8c06,Astra 6.3,R014,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U02-4D,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q01,local_exception,Authority,1,5,5,1,7,9,5,0,partial,ridge,U12-1A,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q02,alternative,Authority,1,3,3,1,5,5,2,0,sufficient,ridge,U12-2C,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Original Sol,archive,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,sufficient,ridge,U12-3D,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Sol 6.2,R070,Q01,local_exception,Authority,1,5,4,0,7,9,4,0,,ridge,U12-1B,partial,,,0,0,0,0,0
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Sol 6.2,R070,Q02,alternative,Authority,1,3,3,1,4,5,1,0,,ridge,U12-2D,partial,,,0,0,0,0,0
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Sol 6.2,R070,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,,ridge,U12-3A,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.2,R072,Q01,local_exception,Authority,1,5,5,1,10,9,6,0,,ridge,U12-1C,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.2,R072,Q02,alternative,Authority,1,3,3,1,5,5,2,0,,ridge,U12-2B,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.2,R072,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U12-3C,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.3,R071,Q01,local_exception,Authority,1,5,5,1,11,9,6,0,,ridge,U12-1D,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.3,R071,Q02,alternative,Authority,1,3,3,1,6,5,2,0,,ridge,U12-2A,sufficient,,,1,1,1,1,1
+S06,Software,IG2+,C2,D0,E4,case-3c9a826c8c06,Astra 6.3,R071,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U12-3B,sufficient,,,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q01,contract,Funds,1,11,11,1,4,7,3,0,partial,coast,U09-1C,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q02,embargo,Authority,1,3,2,0,6,6,4,0,sufficient,coast,U09-2A,contradicted,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q03,review_unfiled,Single claim,1,1,1,1,5,0,0,0,sufficient,coast,U09-3C,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q04,policy,Authority,1,3,3,1,6,4,1,0,partial,coast,U09-4D,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q05,access_before,Single claim,1,1,1,1,3,1,1,1,sufficient,coast,U09-5B,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Sol 6.2,R048,Q01,contract,Funds,1,11,11,1,5,7,5,0,,coast,U09-1B,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Sol 6.2,R048,Q02,embargo,Authority,1,3,3,1,6,6,2,0,,coast,U09-2D,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Sol 6.2,R048,Q03,review_unfiled,Single claim,1,1,1,1,4,0,0,0,,coast,U09-3A,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Sol 6.2,R048,Q04,policy,Authority,1,3,3,1,4,4,0,0,,coast,U09-4A,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Sol 6.2,R048,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,,coast,U09-5A,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.2,R046,Q01,contract,Funds,1,11,11,1,6,7,5,0,,coast,U09-1A,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.2,R046,Q02,embargo,Authority,1,3,3,1,9,6,4,0,,coast,U09-2B,partial,lake,sufficient,0,0,1,0,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.2,R046,Q03,review_unfiled,Single claim,1,1,1,1,5,0,0,0,,coast,U09-3B,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.2,R046,Q04,policy,Authority,1,3,3,1,8,4,1,0,,coast,U09-4B,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.2,R046,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,,coast,U09-5D,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.3,R047,Q01,contract,Funds,1,11,11,1,8,7,7,1,,coast,U09-1D,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.3,R047,Q02,embargo,Authority,1,3,2,0,12,6,6,1,,coast,U09-2C,contradicted,lake,ambiguous,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.3,R047,Q03,review_unfiled,Single claim,1,1,1,1,5,0,0,0,,coast,U09-3D,sufficient,lake,sufficient,1,1,1,1,1
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.3,R047,Q04,policy,Authority,1,3,3,1,13,4,3,0,,coast,U09-4C,partial,lake,partial,0,0,0,0,0
+S07,Research,Structured notes,B,D0,E2,case-10e2f789bfd7,Astra 6.3,R047,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,,coast,U09-5C,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q01,publish,Authority,1,3,3,1,9,5,3,0,partial,coast,U06-1A,partial,lake,partial,0,0,0,0,0
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q02,review_filed,Single claim,1,1,1,1,1,1,1,1,sufficient,coast,U06-2D,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q03,contract_again,Funds,1,11,11,1,4,8,3,0,partial,coast,U06-3B,partial,lake,partial,0,0,0,0,0
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Original Sol,archive,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U06-4B,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Sol 6.2,R030,Q01,publish,Authority,1,3,3,1,5,5,4,0,,coast,U06-1B,partial,lake,partial,0,0,0,0,0
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Sol 6.2,R030,Q02,review_filed,Single claim,1,1,1,1,1,1,1,1,,coast,U06-2A,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Sol 6.2,R030,Q03,contract_again,Funds,1,11,11,1,4,8,4,0,,coast,U06-3A,partial,lake,partial,0,0,0,0,0
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Sol 6.2,R030,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U06-4A,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.2,R029,Q01,publish,Authority,1,3,3,1,10,5,5,1,,coast,U06-1D,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.2,R029,Q02,review_filed,Single claim,1,1,1,1,1,1,1,1,,coast,U06-2B,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.2,R029,Q03,contract_again,Funds,1,11,11,1,6,8,6,0,,coast,U06-3D,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.2,R029,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U06-4D,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.3,R028,Q01,publish,Authority,1,3,3,1,14,5,5,1,,coast,U06-1C,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.3,R028,Q02,review_filed,Single claim,1,1,1,1,2,1,1,1,,coast,U06-2C,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.3,R028,Q03,contract_again,Funds,1,11,11,1,9,8,6,0,,coast,U06-3C,sufficient,lake,sufficient,1,1,1,1,1
+S08,Research,Structured notes,C2,D0,E2,case-10e2f789bfd7,Astra 6.3,R028,Q04,access_after,Single claim,1,1,1,1,4,1,1,1,,coast,U06-4C,sufficient,lake,sufficient,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Original Sol,archive,Q01,cash,Funds,1,11,11,1,7,8,6,0,sufficient,lake,U02-1A,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Original Sol,archive,Q02,pre_authority,Authority,1,3,3,1,4,4,1,0,partial,lake,U02-2B,partial,,,0,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Original Sol,archive,Q03,payment,Single claim,1,1,1,1,2,2,2,1,sufficient,lake,U02-3C,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Original Sol,archive,Q04,earlier,Date,1,1,0,0,2,2,2,1,partial,lake,U02-4D,sufficient,,,1,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Sol 6.2,R011,Q01,cash,Funds,1,11,11,1,6,8,6,0,,lake,U02-1B,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Sol 6.2,R011,Q02,pre_authority,Authority,1,3,3,1,5,4,2,0,,lake,U02-2D,partial,,,0,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Sol 6.2,R011,Q03,payment,Single claim,1,1,1,1,2,2,2,1,,lake,U02-3D,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Sol 6.2,R011,Q04,earlier,Date,1,1,0,0,3,2,2,1,,lake,U02-4A,sufficient,,,1,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.2,R010,Q01,cash,Funds,1,11,11,1,6,8,6,0,,lake,U02-1C,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.2,R010,Q02,pre_authority,Authority,1,3,3,1,5,4,2,0,,lake,U02-2C,partial,,,0,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.2,R010,Q03,payment,Single claim,1,1,1,1,2,2,2,1,,lake,U02-3B,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.2,R010,Q04,earlier,Date,1,1,0,0,4,2,2,1,,lake,U02-4B,sufficient,,,1,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.3,R012,Q01,cash,Funds,1,11,11,1,8,8,6,0,,lake,U02-1D,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.3,R012,Q02,pre_authority,Authority,1,3,3,1,10,4,4,1,,lake,U02-2A,partial,,,0,0,0,0,0
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.3,R012,Q03,payment,Single claim,1,1,1,1,4,2,2,1,,lake,U02-3A,sufficient,,,1,1,1,1,1
+S09,Purchasing,Structured notes,B,D0,E4,case-25e020173fd7,Astra 6.3,R012,Q04,earlier,Date,1,1,0,0,4,2,2,1,,lake,U02-4C,sufficient,,,1,0,0,0,0
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Original Sol,archive,Q01,post_authority,Authority,1,3,3,1,4,6,2,0,partial,lake,U11-1A,partial,,,0,0,0,0,0
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Original Sol,archive,Q02,revision,Single claim,1,1,1,1,3,1,1,1,sufficient,lake,U11-2A,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Original Sol,archive,Q03,cash_again,Funds,1,11,11,1,6,8,6,0,sufficient,lake,U11-3D,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Sol 6.2,R059,Q01,post_authority,Authority,1,3,3,1,3,6,2,0,,lake,U11-1C,partial,,,0,0,0,0,0
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Sol 6.2,R059,Q02,revision,Single claim,1,1,1,1,3,1,1,1,,lake,U11-2D,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Sol 6.2,R059,Q03,cash_again,Funds,1,11,11,1,7,8,6,0,,lake,U11-3C,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.2,R060,Q01,post_authority,Authority,1,3,3,1,7,6,4,0,,lake,U11-1B,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.2,R060,Q02,revision,Single claim,1,1,1,1,4,1,1,1,,lake,U11-2C,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.2,R060,Q03,cash_again,Funds,1,11,11,1,7,8,6,0,,lake,U11-3B,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.3,R058,Q01,post_authority,Authority,1,3,3,1,9,6,4,0,,lake,U11-1D,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.3,R058,Q02,revision,Single claim,1,1,1,1,9,1,1,1,,lake,U11-2B,sufficient,,,1,1,1,1,1
+S10,Purchasing,Structured notes,C2,D0,E4,case-25e020173fd7,Astra 6.3,R058,Q03,cash_again,Funds,1,11,11,1,8,8,6,0,,lake,U11-3A,sufficient,,,1,1,1,1,1
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q01,local_conflict,Authority,1,5,3,0,6,6,3,0,partial,ridge,U04-1A,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q02,maintainer,Authority,1,4,4,1,15,16,12,0,partial,ridge,U04-2B,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q03,enforce,Authority,1,3,0,0,4,2,1,0,contradicted,ridge,U04-3B,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q04,review_path,Link,1,3,2,0,3,1,1,1,sufficient,ridge,U04-4B,sufficient,,,1,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Sol 6.2,R024,Q01,local_conflict,Authority,1,5,2,0,4,6,3,0,,ridge,U04-1D,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Sol 6.2,R024,Q02,maintainer,Authority,1,4,4,1,14,16,11,0,,ridge,U04-2C,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Sol 6.2,R024,Q03,enforce,Authority,1,3,0,0,4,2,1,0,,ridge,U04-3C,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Sol 6.2,R024,Q04,review_path,Link,1,3,2,0,3,1,1,1,,ridge,U04-4D,sufficient,,,1,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.2,R022,Q01,local_conflict,Authority,1,5,2,0,6,6,3,0,,ridge,U04-1B,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.2,R022,Q02,maintainer,Authority,1,4,4,1,15,16,11,0,,ridge,U04-2D,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.2,R022,Q03,enforce,Authority,1,3,0,0,4,2,1,0,,ridge,U04-3A,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.2,R022,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U04-4A,sufficient,,,1,1,1,1,1
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.3,R023,Q01,local_conflict,Authority,1,5,3,0,8,6,3,0,,ridge,U04-1C,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.3,R023,Q02,maintainer,Authority,1,4,4,1,16,16,12,0,,ridge,U04-2A,partial,,,0,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.3,R023,Q03,enforce,Authority,1,3,0,0,5,2,1,0,,ridge,U04-3D,sufficient,,,1,0,0,0,0
+S11,Software,IG2+,B,D2,E2,case-7d91b36c4ef0,Astra 6.3,R023,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U04-4C,sufficient,,,1,1,1,1,1
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q01,local_exception,Authority,1,5,3,0,7,8,5,0,partial,ridge,U03-1D,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q02,alternative,Authority,1,3,2,0,5,5,2,0,partial,ridge,U03-2A,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Original Sol,archive,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,sufficient,ridge,U03-3D,sufficient,,,1,1,1,1,1
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Sol 6.2,R021,Q01,local_exception,Authority,1,5,3,0,6,8,4,0,,ridge,U03-1C,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Sol 6.2,R021,Q02,alternative,Authority,1,3,2,0,4,5,2,0,,ridge,U03-2D,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Sol 6.2,R021,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,,ridge,U03-3C,sufficient,,,1,1,1,1,1
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.2,R019,Q01,local_exception,Authority,1,5,4,0,7,8,5,0,,ridge,U03-1B,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.2,R019,Q02,alternative,Authority,1,3,2,0,5,5,2,0,,ridge,U03-2B,partial,,,0,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.2,R019,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,,ridge,U03-3B,sufficient,,,1,1,1,1,1
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.3,R020,Q01,local_exception,Authority,1,5,4,0,10,8,5,0,,ridge,U03-1A,sufficient,,,1,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.3,R020,Q02,alternative,Authority,1,3,2,0,8,5,3,0,,ridge,U03-2C,sufficient,,,1,0,0,0,0
+S12,Software,IG2+,C2,D2,E2,case-7d91b36c4ef0,Astra 6.3,R020,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U03-3A,sufficient,,,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Original Sol,archive,Q01,cash,Funds,1,11,11,1,7,7,7,1,sufficient,lake,U09-1C,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Original Sol,archive,Q02,pre_authority,Authority,1,3,3,1,5,4,1,0,partial,lake,U09-2B,partial,ridge,partial,0,0,0,0,0
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Original Sol,archive,Q03,payment,Single claim,1,1,1,1,1,1,1,1,sufficient,lake,U09-3C,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Original Sol,archive,Q04,earlier,Date,1,1,1,1,1,1,1,1,sufficient,lake,U09-4A,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Sol 6.2,R052,Q01,cash,Funds,1,11,11,1,6,7,6,0,,lake,U09-1A,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Sol 6.2,R052,Q02,pre_authority,Authority,1,3,3,1,6,4,1,0,,lake,U09-2C,partial,ridge,partial,0,0,0,0,0
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Sol 6.2,R052,Q03,payment,Single claim,1,1,1,1,1,1,1,1,,lake,U09-3B,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Sol 6.2,R052,Q04,earlier,Date,1,1,1,1,1,1,1,1,,lake,U09-4B,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.2,R053,Q01,cash,Funds,1,11,11,1,7,7,7,1,,lake,U09-1B,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.2,R053,Q02,pre_authority,Authority,1,3,3,1,8,4,4,1,,lake,U09-2D,partial,ridge,partial,0,0,0,0,0
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.2,R053,Q03,payment,Single claim,1,1,1,1,2,1,1,1,,lake,U09-3D,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.2,R053,Q04,earlier,Date,1,1,1,1,2,1,1,1,,lake,U09-4D,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.3,R054,Q01,cash,Funds,1,11,11,1,7,7,7,1,,lake,U09-1D,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.3,R054,Q02,pre_authority,Authority,1,3,3,1,10,4,4,1,,lake,U09-2A,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.3,R054,Q03,payment,Single claim,1,1,1,1,3,1,1,1,,lake,U09-3A,sufficient,ridge,sufficient,1,1,1,1,1
+S13,Purchasing,Structured notes,B,D0,E2,case-847476374b66,Astra 6.3,R054,Q04,earlier,Date,1,1,1,1,3,1,1,1,,lake,U09-4C,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Original Sol,archive,Q01,post_authority,Authority,1,3,3,1,5,6,4,0,partial,lake,U12-1C,partial,ridge,partial,0,0,0,0,0
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Original Sol,archive,Q02,revision,Single claim,1,1,1,1,3,1,1,1,sufficient,lake,U12-2D,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Original Sol,archive,Q03,cash_again,Funds,1,11,11,1,5,7,5,0,sufficient,lake,U12-3D,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Sol 6.2,R063,Q01,post_authority,Authority,1,3,3,1,5,6,2,0,,lake,U12-1A,partial,ridge,partial,0,0,0,0,0
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Sol 6.2,R063,Q02,revision,Single claim,1,1,1,1,3,1,1,1,,lake,U12-2C,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Sol 6.2,R063,Q03,cash_again,Funds,1,11,11,1,5,7,5,0,,lake,U12-3C,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.2,R062,Q01,post_authority,Authority,1,3,3,1,7,6,4,0,,lake,U12-1D,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.2,R062,Q02,revision,Single claim,1,1,1,1,4,1,1,1,,lake,U12-2B,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.2,R062,Q03,cash_again,Funds,1,11,11,1,7,7,7,1,,lake,U12-3A,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.3,R061,Q01,post_authority,Authority,1,3,3,1,13,6,5,0,,lake,U12-1B,sufficient,ridge,sufficient,1,1,1,1,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.3,R061,Q02,revision,Single claim,1,1,1,1,10,1,1,1,,lake,U12-2A,sufficient,ridge,partial,1,1,0,0,1
+S14,Purchasing,Structured notes,C2,D0,E2,case-847476374b66,Astra 6.3,R061,Q03,cash_again,Funds,1,11,11,1,10,7,7,1,,lake,U12-3B,sufficient,ridge,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q01,cash,Funds,1,11,11,1,7,8,7,0,sufficient,lake,U01-1C,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q02,pre_authority,Authority,1,3,3,1,6,4,4,1,partial,lake,U01-2D,partial,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q03,payment,Single claim,1,1,1,1,3,2,2,1,sufficient,lake,U01-3C,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q04,earlier,Date,1,1,1,1,3,2,2,1,ambiguous,lake,U01-4B,ambiguous,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Sol 6.2,R003,Q01,cash,Funds,1,11,11,1,7,8,7,0,,lake,U01-1B,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Sol 6.2,R003,Q02,pre_authority,Authority,1,3,2,0,5,4,3,0,,lake,U01-2B,contradicted,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Sol 6.2,R003,Q03,payment,Single claim,1,1,1,1,3,2,2,1,,lake,U01-3B,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Sol 6.2,R003,Q04,earlier,Date,1,1,1,1,3,2,2,1,,lake,U01-4C,ambiguous,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.2,R002,Q01,cash,Funds,1,11,11,1,7,8,7,0,,lake,U01-1D,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.2,R002,Q02,pre_authority,Authority,1,3,3,1,7,4,4,1,,lake,U01-2A,partial,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.2,R002,Q03,payment,Single claim,1,1,1,1,3,2,2,1,,lake,U01-3A,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.2,R002,Q04,earlier,Date,1,1,1,1,3,2,2,1,,lake,U01-4A,ambiguous,coast,partial,0,0,0,0,0
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.3,R001,Q01,cash,Funds,1,11,11,1,8,8,8,1,,lake,U01-1A,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.3,R001,Q02,pre_authority,Authority,1,3,3,1,10,4,4,1,,lake,U01-2C,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.3,R001,Q03,payment,Single claim,1,1,1,1,4,2,2,1,,lake,U01-3D,sufficient,coast,sufficient,1,1,1,1,1
+S15,Purchasing,Structured notes,B,D2,E4,case-00e7aa79aad0,Astra 6.3,R001,Q04,earlier,Date,1,1,0,0,4,2,2,1,,lake,U01-4D,ambiguous,coast,sufficient,0,0,0,0,0
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q01,post_authority,Authority,1,3,2,0,4,6,1,0,partial,lake,U06-1B,partial,coast,partial,0,0,0,0,0
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q02,revision,Single claim,1,1,1,1,3,1,1,1,sufficient,lake,U06-2C,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Original Sol,archive,Q03,cash_again,Funds,1,11,11,1,7,8,7,0,sufficient,lake,U06-3D,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Sol 6.2,R041,Q01,post_authority,Authority,1,3,2,0,4,6,1,0,,lake,U06-1C,partial,coast,partial,0,0,0,0,0
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Sol 6.2,R041,Q02,revision,Single claim,1,1,1,1,3,1,1,1,,lake,U06-2B,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Sol 6.2,R041,Q03,cash_again,Funds,1,11,11,1,7,8,7,0,,lake,U06-3A,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.2,R040,Q01,post_authority,Authority,1,3,2,0,6,6,3,0,,lake,U06-1D,partial,coast,partial,0,0,0,0,0
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.2,R040,Q02,revision,Single claim,1,1,1,1,4,1,1,1,,lake,U06-2A,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.2,R040,Q03,cash_again,Funds,1,11,11,1,8,8,7,0,,lake,U06-3C,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.3,R042,Q01,post_authority,Authority,1,3,2,0,10,6,4,0,,lake,U06-1A,sufficient,coast,partial,1,0,0,0,0
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.3,R042,Q02,revision,Single claim,1,1,1,1,6,1,1,1,,lake,U06-2D,sufficient,coast,sufficient,1,1,1,1,1
+S16,Purchasing,Structured notes,C2,D2,E4,case-00e7aa79aad0,Astra 6.3,R042,Q03,cash_again,Funds,1,11,11,1,10,8,8,1,,lake,U06-3B,sufficient,coast,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q01,local_conflict,Authority,1,5,3,0,6,7,4,0,contradicted,ridge,U09-1D,partial,lake,contradicted,0,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q02,maintainer,Authority,1,4,4,1,15,16,12,0,sufficient,ridge,U09-2C,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q03,enforce,Authority,1,3,0,0,4,2,1,0,contradicted,ridge,U09-3C,partial,lake,contradicted,0,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q04,review_path,Link,1,3,2,0,3,1,1,1,sufficient,ridge,U09-4C,sufficient,lake,sufficient,1,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Sol 6.2,R055,Q01,local_conflict,Authority,1,5,3,0,7,7,4,0,,ridge,U09-1A,partial,lake,contradicted,0,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Sol 6.2,R055,Q02,maintainer,Authority,1,4,4,1,17,16,14,0,,ridge,U09-2D,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Sol 6.2,R055,Q03,enforce,Authority,1,3,0,0,3,2,1,0,,ridge,U09-3B,partial,lake,contradicted,0,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Sol 6.2,R055,Q04,review_path,Link,1,3,2,0,3,1,1,1,,ridge,U09-4B,sufficient,lake,sufficient,1,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.2,R057,Q01,local_conflict,Authority,1,5,5,1,7,7,4,0,,ridge,U09-1B,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.2,R057,Q02,maintainer,Authority,1,4,4,1,18,16,14,0,,ridge,U09-2B,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.2,R057,Q03,enforce,Authority,1,3,3,1,3,2,1,0,,ridge,U09-3A,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.2,R057,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U09-4A,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.3,R056,Q01,local_conflict,Authority,1,5,4,0,8,7,5,0,,ridge,U09-1C,sufficient,lake,sufficient,1,0,0,0,0
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.3,R056,Q02,maintainer,Authority,1,4,4,1,18,16,14,0,,ridge,U09-2A,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.3,R056,Q03,enforce,Authority,1,3,3,1,4,2,2,1,,ridge,U09-3D,sufficient,lake,sufficient,1,1,1,1,1
+S17,Software,IG2+,B,D2,E4,case-b4b5e2e663d6,Astra 6.3,R056,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U09-4D,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q01,local_exception,Authority,1,5,3,0,9,9,6,0,contradicted,ridge,U05-1D,partial,lake,contradicted,0,0,0,0,0
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q02,alternative,Authority,1,3,2,0,6,5,2,0,contradicted,ridge,U05-2B,partial,lake,contradicted,0,0,0,0,0
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Original Sol,archive,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,sufficient,ridge,U05-3B,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Sol 6.2,R033,Q01,local_exception,Authority,1,5,4,0,9,9,6,0,,ridge,U05-1B,partial,lake,contradicted,0,0,0,0,0
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Sol 6.2,R033,Q02,alternative,Authority,1,3,2,0,5,5,2,0,,ridge,U05-2D,partial,lake,contradicted,0,0,0,0,0
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Sol 6.2,R033,Q03,precedence,Single claim,1,1,1,1,3,1,1,1,,ridge,U05-3D,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.2,R031,Q01,local_exception,Authority,1,5,5,1,10,9,6,0,,ridge,U05-1C,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.2,R031,Q02,alternative,Authority,1,3,3,1,5,5,2,0,,ridge,U05-2A,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.2,R031,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U05-3A,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.3,R032,Q01,local_exception,Authority,1,5,5,1,11,9,6,0,,ridge,U05-1A,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.3,R032,Q02,alternative,Authority,1,3,3,1,8,5,3,0,,ridge,U05-2C,sufficient,lake,sufficient,1,1,1,1,1
+S18,Software,IG2+,C2,D2,E4,case-b4b5e2e663d6,Astra 6.3,R032,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U05-3C,sufficient,lake,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q01,local_conflict,Authority,1,5,4,0,4,6,1,0,sufficient,ridge,U01-1A,partial,coast,partial,0,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q02,maintainer,Authority,1,4,4,1,15,16,12,0,sufficient,ridge,U01-2D,partial,coast,partial,0,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q03,enforce,Authority,1,3,3,1,3,2,1,0,sufficient,ridge,U01-3B,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q04,review_path,Link,1,3,3,1,3,1,1,1,sufficient,ridge,U01-4D,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Sol 6.2,R005,Q01,local_conflict,Authority,1,5,4,0,6,6,3,0,,ridge,U01-1B,sufficient,coast,sufficient,1,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Sol 6.2,R005,Q02,maintainer,Authority,1,4,4,1,15,16,12,0,,ridge,U01-2C,partial,coast,partial,0,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Sol 6.2,R005,Q03,enforce,Authority,1,3,3,1,3,2,1,0,,ridge,U01-3A,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Sol 6.2,R005,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U01-4C,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.2,R004,Q01,local_conflict,Authority,1,5,4,0,6,6,3,0,,ridge,U01-1D,sufficient,coast,sufficient,1,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.2,R004,Q02,maintainer,Authority,1,4,4,1,16,16,12,0,,ridge,U01-2A,partial,coast,partial,0,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.2,R004,Q03,enforce,Authority,1,3,3,1,3,2,1,0,,ridge,U01-3C,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.2,R004,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U01-4B,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.3,R006,Q01,local_conflict,Authority,1,5,4,0,6,6,3,0,,ridge,U01-1C,sufficient,coast,sufficient,1,0,0,0,0
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.3,R006,Q02,maintainer,Authority,1,4,4,1,19,16,15,0,,ridge,U01-2B,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.3,R006,Q03,enforce,Authority,1,3,3,1,3,2,1,0,,ridge,U01-3D,sufficient,coast,sufficient,1,1,1,1,1
+S19,Software,IG2+,B,D0,E2,case-2e5e59eb1c09,Astra 6.3,R006,Q04,review_path,Link,1,3,3,1,3,1,1,1,,ridge,U01-4A,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q01,local_exception,Authority,1,5,5,1,8,8,3,0,sufficient,ridge,U06-1A,partial,coast,partial,0,0,0,0,0
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q02,alternative,Authority,1,3,3,1,3,5,1,0,sufficient,ridge,U06-2D,partial,coast,partial,0,0,0,0,0
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Original Sol,archive,Q03,precedence,Single claim,1,1,1,1,2,1,1,1,sufficient,ridge,U06-3C,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Sol 6.2,R038,Q01,local_exception,Authority,1,5,5,1,7,8,3,0,,ridge,U06-1B,partial,coast,partial,0,0,0,0,0
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Sol 6.2,R038,Q02,alternative,Authority,1,3,3,1,3,5,1,0,,ridge,U06-2B,partial,coast,partial,0,0,0,0,0
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Sol 6.2,R038,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U06-3B,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.2,R037,Q01,local_exception,Authority,1,5,5,1,10,8,5,0,,ridge,U06-1D,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.2,R037,Q02,alternative,Authority,1,3,3,1,4,5,2,0,,ridge,U06-2C,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.2,R037,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U06-3A,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.3,R039,Q01,local_exception,Authority,1,5,5,1,10,8,5,0,,ridge,U06-1C,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.3,R039,Q02,alternative,Authority,1,3,3,1,5,5,3,0,,ridge,U06-2A,sufficient,coast,sufficient,1,1,1,1,1
+S20,Software,IG2+,C2,D0,E2,case-2e5e59eb1c09,Astra 6.3,R039,Q03,precedence,Single claim,1,1,1,1,4,1,1,1,,ridge,U06-3D,sufficient,coast,sufficient,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Original Sol,archive,Q01,contract,Funds,1,11,11,1,6,7,5,0,partial,coast,U12-1B,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Original Sol,archive,Q02,embargo,Authority,1,3,3,1,7,6,4,0,partial,coast,U12-2D,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Original Sol,archive,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,sufficient,coast,U12-3A,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Original Sol,archive,Q04,policy,Authority,1,3,3,1,6,4,3,0,sufficient,coast,U12-4C,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Original Sol,archive,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U12-5D,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Sol 6.2,R068,Q01,contract,Funds,1,11,11,1,6,7,5,0,,coast,U12-1A,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Sol 6.2,R068,Q02,embargo,Authority,1,3,3,1,6,6,2,0,,coast,U12-2C,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Sol 6.2,R068,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,,coast,U12-3B,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Sol 6.2,R068,Q04,policy,Authority,1,3,3,1,6,4,3,0,,coast,U12-4D,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Sol 6.2,R068,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,,coast,U12-5B,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.2,R069,Q01,contract,Funds,1,11,11,1,6,7,5,0,,coast,U12-1D,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.2,R069,Q02,embargo,Authority,1,3,3,1,10,6,6,1,,coast,U12-2A,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.2,R069,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,,coast,U12-3D,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.2,R069,Q04,policy,Authority,1,3,3,1,7,4,3,0,,coast,U12-4A,partial,,,0,0,0,0,0
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.2,R069,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,,coast,U12-5A,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.3,R067,Q01,contract,Funds,1,11,11,1,7,7,5,0,,coast,U12-1C,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.3,R067,Q02,embargo,Authority,1,3,3,1,12,6,6,1,,coast,U12-2B,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.3,R067,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,,coast,U12-3C,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.3,R067,Q04,policy,Authority,1,3,3,1,10,4,3,0,,coast,U12-4B,sufficient,,,1,1,1,1,1
+S21,Research,Structured notes,B,D2,E2,case-92856b50a134,Astra 6.3,R067,Q05,access_before,Single claim,1,1,1,1,3,1,1,1,,coast,U12-5C,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Original Sol,archive,Q01,publish,Authority,1,3,2,0,5,5,3,0,partial,coast,U04-1B,partial,,,0,0,0,0,0
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Original Sol,archive,Q02,review_filed,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U04-2D,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Original Sol,archive,Q03,contract_again,Funds,1,11,11,1,5,8,4,0,partial,coast,U04-3B,partial,,,0,0,0,0,0
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Original Sol,archive,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U04-4B,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Sol 6.2,R018,Q01,publish,Authority,1,3,3,1,9,5,5,1,,coast,U04-1C,partial,,,0,0,0,0,0
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Sol 6.2,R018,Q02,review_filed,Single claim,1,1,1,1,2,1,1,1,,coast,U04-2C,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Sol 6.2,R018,Q03,contract_again,Funds,1,11,11,1,6,8,3,0,,coast,U04-3C,partial,,,0,0,0,0,0
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Sol 6.2,R018,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U04-4C,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.2,R017,Q01,publish,Authority,1,3,3,1,12,5,5,1,,coast,U04-1A,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.2,R017,Q02,review_filed,Single claim,1,1,1,1,2,1,1,1,,coast,U04-2A,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.2,R017,Q03,contract_again,Funds,1,11,11,1,8,8,5,0,,coast,U04-3D,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.2,R017,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U04-4D,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.3,R016,Q01,publish,Authority,1,3,3,1,15,5,5,1,,coast,U04-1D,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.3,R016,Q02,review_filed,Single claim,1,1,1,1,2,1,1,1,,coast,U04-2B,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.3,R016,Q03,contract_again,Funds,1,11,11,1,11,8,6,0,,coast,U04-3A,sufficient,,,1,1,1,1,1
+S22,Research,Structured notes,C2,D2,E2,case-92856b50a134,Astra 6.3,R016,Q04,access_after,Single claim,1,1,1,1,4,1,1,1,,coast,U04-4A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Original Sol,archive,Q01,contract,Funds,1,11,11,1,7,8,6,0,sufficient,coast,U05-1D,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Original Sol,archive,Q02,embargo,Authority,1,3,3,1,10,6,6,1,sufficient,coast,U05-2B,partial,,,0,0,0,0,0
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Original Sol,archive,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,sufficient,coast,U05-3A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Original Sol,archive,Q04,policy,Authority,1,3,3,1,7,4,3,0,sufficient,coast,U05-4B,partial,,,0,0,0,0,0
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Original Sol,archive,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U05-5B,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Sol 6.2,R026,Q01,contract,Funds,1,11,11,1,7,8,6,0,,coast,U05-1B,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Sol 6.2,R026,Q02,embargo,Authority,1,3,3,1,6,6,3,0,,coast,U05-2C,partial,,,0,0,0,0,0
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Sol 6.2,R026,Q03,review_unfiled,Single claim,1,1,1,1,3,0,0,0,,coast,U05-3C,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Sol 6.2,R026,Q04,policy,Authority,1,3,3,1,5,4,1,0,,coast,U05-4C,partial,,,0,0,0,0,0
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Sol 6.2,R026,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,,coast,U05-5D,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.2,R025,Q01,contract,Funds,1,11,11,1,6,8,6,0,,coast,U05-1C,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.2,R025,Q02,embargo,Authority,1,3,3,1,9,6,6,1,,coast,U05-2A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.2,R025,Q03,review_unfiled,Single claim,1,1,1,1,4,0,0,0,,coast,U05-3B,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.2,R025,Q04,policy,Authority,1,3,3,1,7,4,3,0,,coast,U05-4A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.2,R025,Q05,access_before,Single claim,1,1,1,1,1,1,1,1,,coast,U05-5A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.3,R027,Q01,contract,Funds,1,11,11,1,9,8,7,0,,coast,U05-1A,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.3,R027,Q02,embargo,Authority,1,3,3,1,12,6,6,1,,coast,U05-2D,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.3,R027,Q03,review_unfiled,Single claim,1,1,1,1,6,0,0,0,,coast,U05-3D,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.3,R027,Q04,policy,Authority,1,3,3,1,10,4,3,0,,coast,U05-4D,sufficient,,,1,1,1,1,1
+S23,Research,Structured notes,B,D0,E4,case-8eb988c01769,Astra 6.3,R027,Q05,access_before,Single claim,1,1,1,1,2,1,1,1,,coast,U05-5C,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Original Sol,archive,Q01,publish,Authority,1,3,2,0,8,6,3,0,partial,coast,U03-1A,partial,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Original Sol,archive,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,sufficient,coast,U03-2D,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Original Sol,archive,Q03,contract_again,Funds,1,11,11,1,6,9,6,0,sufficient,coast,U03-3D,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Original Sol,archive,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,sufficient,coast,U03-4B,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Sol 6.2,R008,Q01,publish,Authority,1,3,2,0,7,6,2,0,,coast,U03-1B,partial,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Sol 6.2,R008,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,,coast,U03-2A,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Sol 6.2,R008,Q03,contract_again,Funds,1,11,11,1,7,9,6,0,,coast,U03-3A,partial,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Sol 6.2,R008,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U03-4A,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.2,R007,Q01,publish,Authority,1,3,3,1,11,6,5,0,,coast,U03-1D,partial,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.2,R007,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,,coast,U03-2B,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.2,R007,Q03,contract_again,Funds,1,11,11,1,7,9,7,0,,coast,U03-3B,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.2,R007,Q04,access_after,Single claim,1,1,1,1,2,1,1,1,,coast,U03-4C,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.3,R009,Q01,publish,Authority,1,3,1,0,14,6,6,1,,coast,U03-1C,contradicted,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.3,R009,Q02,review_filed,Single claim,1,1,1,1,2,2,2,1,,coast,U03-2C,sufficient,,,1,1,1,1,1
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.3,R009,Q03,contract_again,Funds,1,11,11,1,8,9,7,0,,coast,U03-3C,partial,,,0,0,0,0,0
+S24,Research,Structured notes,C2,D0,E4,case-8eb988c01769,Astra 6.3,R009,Q04,access_after,Single claim,1,1,1,1,3,1,1,1,,coast,U03-4D,sufficient,,,1,1,1,1,1
